@@ -1,0 +1,569 @@
+[
+  {
+    "instruction": "What is the difference between torque and moment?",
+    "input": "",
+    "output": "Both are force times a distance, so the difference is in what the distance is measured to. A moment is taken about a point or an axis you choose, and it can bend a beam or tip a body. Torque is the same product taken about the axis of rotation of a shaft, and its effect is to spin that shaft. In a motor datasheet the rated torque is what the shaft delivers; in a structural calculation the bending moment is what the section must survive. Say torque when a shaft turns and moment when something bends or tips, and you will be understood. Handout 3, Section 2, has the worked example for the shaft case.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between mass and weight?",
+    "input": "",
+    "output": "Mass is the quantity of matter in a body, measured in kilograms, and it does not change when you move the body. Weight is the gravitational force on that mass, measured in newtons, and it changes with the local value of g. So a 12 kg test rig has a mass of 12 kg and weighs about 118 N on the floor of the lab, and a little less on a high floor. Datasheets often say 'weight: 12 kg', which is loose usage; in careful technical English write mass for kilograms and weight for newtons. Handout 1, Section 3, states the convention the course expects.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between stress and strain?",
+    "input": "",
+    "output": "Stress is the internal force per unit area a material carries, in pascals, and strain is the relative deformation it undergoes, the change in length divided by the original length, so it has no unit. Stress is the cause and strain the response, linked by the elastic modulus within the linear range. So do not say a part has high strain when you mean it carries a high stress; say what you measured. Handout 2, Section 1, uses the tensile bar to show both on one plot.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between force and pressure?",
+    "input": "",
+    "output": "Force is a total push or pull in newtons; pressure is that force spread over an area, in newtons per square metre. The same 500 N force on a contact area of 0.01 square metres gives 50 kPa, and on 0.001 square metres it gives 500 kPa, so pressure answers how concentrated the load is. In a hydraulic press a small piston creates the pressure and a large piston turns it back into a large force. Say pressure when you quote the per-area value and force when you quote the load total. Handout 4, Section 2, has the press diagram.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between stiffness and strength?",
+    "input": "",
+    "output": "Stiffness is resistance to elastic deformation: how much a part deflects per unit load, expressed as the slope of the load-deflection curve, for example newtons per millimetre. Strength is the stress at which the material fails or yields, in pascals. A stiff material can still be brittle and weak in tension, and a ductile steel can be strong without being the stiffest choice. Deflection checks use stiffness; failure checks use strength. Handout 3, Section 2, compares a ceramic and a mild steel on the same axes.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between elastic and plastic behaviour?",
+    "input": "",
+    "output": "Elastic behaviour is reversible: when the load is removed the part returns to its original length, and the strain is proportional to the stress up to the yield point. Plastic behaviour is permanent: beyond yield the part keeps some deformation after unloading. A paper clip is elastic for a small bend and plastic once it stays bent. In design you keep working loads inside the elastic range, and you use plastic behaviour deliberately in forming. Handout 3, Section 2, marks the yield point on the curve.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a static load and a dynamic load?",
+    "input": "",
+    "output": "A static load is steady or applied so slowly that no inertial effect matters, as with the dead weight of a tank on its supports. A dynamic load varies with time: it may be cyclic, as in a rotating shaft, or impulsive, as in a dropped weight, and it can excite vibration and fatigue. On a bridge the deck's own weight is static and traffic is dynamic. Say dynamic when the load's variation with time is what you are designing against. Handout 3, Section 4, classifies the load cases.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between friction and drag?",
+    "input": "",
+    "output": "Friction acts between two surfaces in contact and is roughly proportional to the normal force between them, as with a block on a bench. Drag is the resistance of a fluid to a body moving through it, and it grows with speed, roughly with the square of velocity for turbulence. Both oppose relative motion, but the mechanism is different: surface contact against fluid shearing. Say friction for the sliding pair and drag for the body in air or water. Handout 4, Section 3, gives the two coefficients.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between centre of mass and centroid?",
+    "input": "",
+    "output": "The centre of mass is the mass-weighted point about which the body balances; the centroid is the geometric centre of a shape, computed from its area or volume alone. For a body of uniform density the two coincide, which is why the difference is easy to miss. Stability and dynamics use the centre of mass; the bending and section properties of a shape use the centroid. So for a composite beam of steel and concrete they differ, and you need both. Handout 1, Section 5, works the composite example.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between the second moment of area and the polar moment of area?",
+    "input": "",
+    "output": "The second moment of area, written I and measured in millimetres to the fourth, measures a section's resistance to bending about a chosen axis, and it appears in beam deflection. The polar second moment, written J and the same unit, is taken about an axis perpendicular to the section and measures resistance to torsion, as for a shaft. A circular shaft in torsion uses J, a beam in bending uses I, and for a circle J is twice I. Handout 3, Section 3, tabulates both for common sections.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between hardness and toughness?",
+    "input": "",
+    "output": "Hardness is resistance to local indentation, measured for instance on the Brinell or Vickers scale. Toughness is the energy a material absorbs before it fractures, measured in a Charpy impact test. A hard material is often brittle, so a fully hardened tool steel cuts well but a hammer blow may crack it; tempering brings toughness back at some cost in hardness. So specify hardness for wear and toughness for impact. Handout 5, Section 1, relates the two with the heat-treatment curve.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a ductile and a brittle material?",
+    "input": "",
+    "output": "A ductile material yields and stretches a long way before it breaks, so its fracture surface shows local necking, and mild steel is the standard example. A brittle material breaks with little or no plastic deformation, often along a crystal cleavage plane, as cast iron and glass do. The tensile test shows this as elongation at fracture: a large percentage means ductile. Say ductile when the part can be expected to warn you before failing, brittle when it cannot. Handout 5, Section 1, gives the elongation values.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between annealing and quenching?",
+    "input": "",
+    "output": "Both are heat treatments: you heat the steel and then control the cooling. Annealing cools it slowly in a furnace, which softens it, removes residual stress and restores ductility after working. Quenching cools it rapidly in oil or water to trap the hard martensitic structure, which raises hardness but leaves it brittle, so it is usually followed by tempering. Say annealing when the aim is to soften and relieve, quenching when the aim is to harden. Handout 5, Section 2, shows the cooling curves.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between yield strength and ultimate strength?",
+    "input": "",
+    "output": "Yield strength is the stress at which the material begins to deform permanently, and it is the limit design normally keeps below. Ultimate strength is the highest stress on the engineering stress-strain curve, reached before necking; beyond it the load falls although the local stress keeps rising. Design codes use a fraction of yield, not of ultimate, because the part has already deformed at yield. So report both but check the allowable against yield. Handout 5, Section 1, marks both points.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between fatigue and creep?",
+    "input": "",
+    "output": "Fatigue is damage from repeated or cyclic stress, even below the static yield strength, and it starts at stress concentrations such as a notch or a sharp corner. Creep is slow permanent deformation under a sustained stress at elevated temperature, as in a turbine blade on load for thousands of hours. Fatigue depends on the number of cycles; creep depends on time at temperature. Say fatigue for a vibrating bracket and creep for a hot, steadily loaded component. Handout 5, Section 3, separates the two test methods.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between an alloy and a composite?",
+    "input": "",
+    "output": "An alloy is a metallic material with another element dissolved or dispersed in it at the level of the crystal structure, as zinc in copper gives brass; the metal behaves as one phase. A composite keeps its constituents separate, for example carbon fibres in a polymer matrix, with the fibres carrying load and the matrix keeping them in place. So brass is an alloy and a carbon-fibre panel is a composite. Say composite only when the constituents remain distinguishable in the finished material. Handout 5, Section 4, shows both microstructures.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between corrosion and erosion?",
+    "input": "",
+    "output": "Corrosion is chemical or electrochemical attack on a metal, such as iron rusting in moist air or galvanic attack where two metals touch in an electrolyte. Erosion is mechanical removal of material by particles or high-speed fluid dragging on the surface, as in a slurry pipe. In service both can act at once, erosion-corrosion, and the rate is faster than either alone. Say corrosion when the damage needs a chemical reaction and erosion when it needs flow with solids. Handout 5, Section 5, discusses the combined case.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between thermal conductivity and thermal diffusivity?",
+    "input": "",
+    "output": "Thermal conductivity is the property that governs steady-state heat conduction, in watts per metre kelvin; it tells you how large a heat flux a given temperature gradient carries. Thermal diffusivity adds density and specific heat and governs how quickly a temperature change travels through the material in a transient, in square metres per second. Copper is high in both, so a copper block spreads heat fast and reaches steady state fast. Say conductivity for the steady rate and diffusivity for the speed of response. Handout 6, Section 1, contrasts copper with brick.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between heat and temperature?",
+    "input": "",
+    "output": "Heat is energy in transit from a hotter body to a colder one, measured in joules; temperature is a measure of the average kinetic energy of the molecules, in kelvin. So a bathtub at 40 degrees contains far more heat than a cup of boiling water, because it has much more mass, even though its temperature is lower. Say heat when you mean energy transferred or stored and temperature when you mean the degree of hotness. Handout 6, Section 1, uses the cup and the bath to make the point.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between conduction and convection?",
+    "input": "",
+    "output": "Conduction transfers heat through matter held still, by molecular collision and electron movement, from hot region to cold, as along a metal bar. Convection transfers heat by bulk movement of a fluid: hot air rises and carries its energy with it. Convection is natural when buoyancy drives it and forced when a fan or pump does. A wall resists conduction; a radiator delivers heat mostly by convection. Handout 6, Section 2, draws the two on one plate.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between specific heat and latent heat?",
+    "input": "",
+    "output": "Specific heat is the energy needed to raise one kilogram of a substance by one kelvin while its phase stays the same, in joules per kilogram kelvin. Latent heat is the energy absorbed or released per kilogram during a change of phase at constant temperature, such as melting ice or boiling water. Water's latent heat of vaporisation is far larger than its specific heat, which is why steam carries so much energy. Say latent when the temperature does not change. Handout 6, Section 2, gives values for water.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between an isothermal and an adiabatic process?",
+    "input": "",
+    "output": "An isothermal process holds the temperature constant while heat is exchanged with the surroundings, usually because it proceeds slowly. An adiabatic process exchanges no heat with the surroundings, usually because it proceeds quickly or the vessel is insulated, so the work done shows up as a temperature change. Compressing air rapidly gives an adiabatic rise; compressing it slowly in a cooled cylinder approaches isothermal. Say isothermal when temperature is held, adiabatic when heat transfer is zero. Handout 6, Section 3, compares the two paths.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between laminar and turbulent flow?",
+    "input": "",
+    "output": "In laminar flow the fluid moves in smooth layers, each sliding past the next, and the velocity profile across a pipe is a clean parabola; it occurs at low Reynolds number, below roughly two thousand in a pipe. In turbulent flow eddies mix the fluid across the pipe, the profile is flatter, and the pressure drop is higher for the same flow rate; it occurs above roughly four thousand. Smoke rising from a cigarette shows both, laminar first and then breaking into eddies. Handout 4, Section 5, gives the Reynolds formula.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between mass flow rate and volumetric flow rate?",
+    "input": "",
+    "output": "Volumetric flow rate is the volume passing a point per second, in cubic metres per second; mass flow rate is the mass per second, in kilograms per second, and the two are linked by density. For a liquid the density hardly changes, so the two track each other. For a gas the density depends on pressure and temperature, so a volumetric figure is meaningless without its state; mass flow is conserved along the pipe. Say mass flow when you are balancing a compressible system. Handout 4, Section 5, states the conversion.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between gauge pressure and absolute pressure?",
+    "input": "",
+    "output": "Gauge pressure is measured relative to the local atmosphere, so a tyre at 220 kPa gauge reads zero when open to the air. Absolute pressure is measured from a perfect vacuum and equals gauge pressure plus atmospheric pressure, about 101 kPa, so that tyre is at about 321 kPa absolute. Vacuum readings are negative gauge pressures. Say which one you mean whenever a value matters: a pump curve in gauge pressure and a thermodynamic property in absolute pressure are different numbers. Handout 4, Section 1, labels both scales.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between internal energy and enthalpy?",
+    "input": "",
+    "output": "Internal energy is the energy of the molecules inside a system, and for a closed rigid vessel the first law is written on it. Enthalpy is internal energy plus the pressure-volume product, and that extra term is the flow work needed to push a fluid into and out of an open device. So for a turbine, a nozzle or a boiler, the steady-flow energy balance uses enthalpy, and for a rigid sealed tank it uses internal energy. Say enthalpy when mass crosses the boundary. Handout 6, Section 4, derives the extra term.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a closed system and an open system?",
+    "input": "",
+    "output": "A closed system, also called a control mass, has no mass crossing its boundary, though heat and work may cross it, as in a sealed piston-cylinder. An open system, or control volume, has mass entering and leaving steadily, as in a pump, a compressor or a heat exchanger. The energy balance differs by the flow work term, which is why open systems are written with enthalpy. Say control volume when you are following the fluid through a device. Handout 6, Section 4, draws the boundaries.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between natural and forced convection?",
+    "input": "",
+    "output": "Natural convection moves fluid by buoyancy: a warm layer is less dense and rises, drawing cooler fluid in, with no external mover. Forced convection drives the fluid with a fan, pump or blower, so the flow speed is set by the device and the heat transfer coefficient is much higher. A radiator in a still room works by natural convection; the same radiator behind a fan works by forced convection. Say forced only when a machine supplies the flow. Handout 6, Section 2, compares the two coefficients.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between current and voltage?",
+    "input": "",
+    "output": "Current is the rate at which charge flows through a conductor, measured in amperes; voltage is the potential difference between two points that drives that flow, measured in volts. The usual plumbing picture is right in this respect: voltage is the pressure head, current is the flow it produces, and resistance is what the pipe offers. A 1.5 V cell can deliver a large current if the resistance is small, and a voltage exists even when nothing flows. Say voltage for the driving difference and current for the rate of charge flow. Handout 7, Section 1, draws the circuit with both labelled.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between AC and DC?",
+    "input": "",
+    "output": "Direct current flows in one direction with a constant value, as from a battery. Alternating current reverses direction periodically, and is described by its frequency and its root-mean-square value: the 220 V mains is an RMS value of a 50 Hz sine wave, with a peak near 311 V. The grid is AC because transformers work on changing current and it is easier to interrupt. A rectifier converts AC to DC, an inverter does the reverse. Say AC only when the current reverses. Handout 7, Section 1, shows both waveforms.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between resistance and resistivity?",
+    "input": "",
+    "output": "Resistance is a property of a particular piece of material, in ohms, and it depends on the material, the length and the cross-section: R equals rho times length over area. Resistivity is a property of the material itself, in ohm-metres, and does not depend on the size of the sample. Copper has a low resistivity, but a long, thin copper wire can still have a high resistance. So name the material's resistivity and the component's resistance. Handout 7, Section 2, lists resistivities for the common conductors.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a series and a parallel connection?",
+    "input": "",
+    "output": "In a series connection there is one path, so the same current flows through every element, the voltages add, and the total resistance is the sum. In a parallel connection there are several paths, the same voltage appears across each element, the currents add, and the reciprocals of the resistances are summed. Domestic sockets are wired in parallel so that each appliance gets the full mains voltage. Say series for added voltage and parallel for shared voltage. Handout 7, Section 2, works one lamp circuit each way.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a capacitor and a battery?",
+    "input": "",
+    "output": "A capacitor stores energy in the electric field between two conductors with an insulating layer between them, and it charges and discharges quickly, which is why it suits filtering, timing and transient supply. A battery stores chemical energy and releases it through a reaction, so it holds far more energy for its size but delivers it slowly. A supercapacitor stands between the two, high power and moderate energy. Say capacitor when the job is short bursts or smoothing, battery when it is sustained supply. Handout 7, Section 3, compares energy density and power density.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between an inductor and a transformer?",
+    "input": "",
+    "output": "An inductor is a single winding that stores energy in a magnetic field and opposes any change in the current through it, which is why it smooths current. A transformer has two or more windings sharing a magnetic core: an alternating current in the primary drives flux in the core, and that flux induces a voltage in the secondary at a ratio set by the turns. It transfers energy, does not store it, and does nothing with steady direct current. Say transformer when the voltage level is changed. Handout 7, Section 3, gives the turns-ratio relation.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a diode and a transistor?",
+    "input": "",
+    "output": "A diode is a two-terminal device that conducts easily in one direction and blocks the other, so it is used for rectification and for protecting against reverse polarity. A transistor has three terminals, and a small signal at the control terminal regulates a much larger current between the other two, so it amplifies or switches. A diode decides the direction of flow; a transistor decides how much flows. Say transistor when the device is being used as a controlled switch or amplifier. Handout 8, Section 1, shows both symbols and their regions of operation.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a rectifier and an inverter?",
+    "input": "",
+    "output": "A rectifier converts alternating current into direct current, using diodes or controlled switches, and is the input stage of most chargers and drives. An inverter does the opposite, converting direct current into alternating current, usually by switching transistors rapidly and shaping the output with pulse-width modulation. In an electric vehicle the inverter drives the motor from the battery; a solar installation has both, a rectifier for charging and an inverter for feeding the grid. Say rectifier for AC to DC and inverter for DC to AC. Handout 8, Section 2, shows the two stages in one drive.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between an analog and a digital signal?",
+    "input": "",
+    "output": "An analog signal is continuous in time and amplitude and may take any value, so noise added along the way is kept as part of the signal. A digital signal carries its information as discrete samples at a fixed rate and quantised to a fixed number of levels, usually binary, so noise below the decision threshold can be removed and copies are exact. The cost is quantisation error and the need to sample fast enough. Say digital when the signal has been sampled and coded, and name the sample rate when it matters. Handout 8, Section 3, shows a sampled sine wave.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a sensor and a transducer?",
+    "input": "",
+    "output": "A transducer converts one form of energy into another, for example a thermocouple turning temperature into a small voltage or a loudspeaker turning a voltage into sound. A sensor is the complete sensing device built around a transduction element, with its housing, connections and often its conditioning circuit, giving an output a control system can use. Strictly the thermocouple is a transducer and the packaged temperature sensor is the sensor; in practice sensor is used for the whole device, which is acceptable. Say sensing element when you mean the part that does the conversion. Handout 9, Section 1, separates the two in the block diagram.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between accuracy and precision?",
+    "input": "",
+    "output": "Accuracy is how close a reading is to the true value, and it is limited by systematic error or bias. Precision is how closely repeated readings agree with each other, and it is limited by random error or scatter. An instrument can be precise and inaccurate at the same time, for example a voltmeter that reads 10.02 V every time when the true value is 10.00 V. Calibration addresses accuracy; averaging repeated readings improves precision. Say accuracy for closeness to truth and precision for repeatability. Handout 9, Section 2, shows the dartboard picture.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between an open-loop and a closed-loop system?",
+    "input": "",
+    "output": "An open-loop system applies its input without measuring the result, as a stepper motor driven by a fixed pulse count, so it cannot notice or correct a disturbed output. A closed-loop system measures the output, compares it with the set point, and feeds the error back to act again, so it rejects disturbances but can overshoot or oscillate if the gain is too high. A thermostat is closed loop; a toaster on a timer is open loop. Say closed loop when a sensor and feedback are part of the loop. Handout 8, Section 4, draws both loops.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between feedback and feedforward control?",
+    "input": "",
+    "output": "Feedback waits until the measured error appears and then corrects it, as a thermostat reacts to a temperature drop after the room has cooled. Feedforward measures the disturbance itself and acts before the error appears, as a boiler controller that raises firing when the steam demand flow is seen to rise. Feedforward needs a model of how the disturbance affects the plant and cannot check the final result on its own, so the two are often combined. Say feedforward only when the disturbance is measured. Handout 10, Section 1, shows the two block diagrams.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between the steady-state and the transient response?",
+    "input": "",
+    "output": "The steady-state response is what a system settles to after enough time, when the variables are constant or repeat periodically and the rates of change are zero or periodic. The transient response is the path taken to get there: overshoot, ringing, slow creep towards the final value. So a motor's steady-state speed and the transient current spike at start-up are different questions. Ratings usually refer to steady state; protection and power supply design must cover the transient. Say transient when time dependence is the point. Handout 10, Section 2, shows a step response with both regions marked.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between rise time and settling time?",
+    "input": "",
+    "output": "Both describe a step response: rise time is how long the output takes to move from one tenth to nine tenths of its final value, and it measures speed. Settling time is how long it takes to enter and stay inside a band around the final value, typically within two or five per cent, so it includes overshoot and ringing and measures how soon the response can be treated as finished. A fast rise with poor damping can have a long settling time. Say rise time for speed and settling time for completion. Handout 10, Section 2, marks both on the same curve.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between proportional and integral action?",
+    "input": "",
+    "output": "Proportional action produces an output proportional to the present error, so it reacts at once but needs a non-zero error to hold a steady output, which leaves an offset. Integral action produces an output from the accumulated error, so any remaining offset drives the integral up until it is removed, but the accumulation adds lag and can cause overshoot. Most controllers use both, proportional and integral, since each covers the other's weakness. Say integral when the point is removing offset. Handout 10, Section 3, shows the two responses side by side.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between sampling rate and bit depth?",
+    "input": "",
+    "output": "Sampling rate is how many times per second the signal is measured, in hertz, and it sets the highest frequency that can be represented: the Nyquist criterion requires more than twice the highest input frequency, or the high frequencies alias down into the band. Bit depth is how many levels each sample can take, and it sets amplitude resolution and the quantisation noise floor, roughly six decibels better per extra bit. So sampling rate governs bandwidth and bit depth governs dynamic range. Say aliasing when the rate is too low and quantisation when the depth is too low. Handout 8, Section 3, quantises one waveform at two depths.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between convolution and correlation?",
+    "input": "",
+    "output": "Convolution combines two signals by reversing one, shifting it and integrating the overlap, and it gives the output of a system from its impulse response, which is why it describes filtering. Correlation slides one signal past the other without reversing it and measures their similarity at each lag, which is why it is used to find time delays and repeated patterns. Mathematically, correlation with one signal reversed is convolution. Say convolution for system response and correlation for alignment or similarity. Handout 11, Section 2, plots both for the same pair.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a low-pass and a high-pass filter?",
+    "input": "",
+    "output": "A low-pass filter lets frequencies below its cutoff through and attenuates those above, so it is used to smooth a noisy signal and to prevent aliasing ahead of an analog-to-digital converter. A high-pass filter lets frequencies above its cutoff through and attenuates the low ones, so it removes slow drift and direct offset, usually before amplifying a small sensor signal. The cutoff is the frequency at which the output has dropped to one over root two of its passband value. Say low-pass for smoothing and high-pass for removing drift. Handout 11, Section 3, gives both Bode plots.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a time constant and a delay?",
+    "input": "",
+    "output": "A time constant belongs to a first-order response: after a step the output reaches about sixty-three per cent of its final change after one time constant and about ninety-five per cent after three, so it describes how quickly the response catches up. A pure delay, or dead time, is a fixed interval during which the output does not start to respond at all, as when a conveyor carries a change to the sensor. A delay adds no smoothing, only lateness. Say dead time when the response is late but not slowed. Handout 10, Section 2, plots a lag and a delay together.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between the resolution and the sensitivity of an instrument?",
+    "input": "",
+    "output": "Resolution is the smallest change in the input that produces a distinguishable change in the output, for example 0.1 degree on a thermometer display. Sensitivity is the slope of the calibration, the change in output per unit change in input, for example millivolts per degree for a thermocouple. High sensitivity does not guarantee good resolution if the output is buried in noise, and a digital display can show fine steps without being accurate to them. Say resolution when you mean the smallest detectable step. Handout 9, Section 2, compares the two on a calibration curve.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a step-up and a step-down transformer?",
+    "input": "",
+    "output": "Both transfer power between windings through a shared magnetic core, and the voltage ratio follows the turns ratio. A step-up transformer has more turns on the secondary, so it raises the voltage and lowers the current; a step-down transformer has fewer turns on the secondary, so it lowers the voltage and raises the current. Power stays approximately the same apart from losses. Generation is stepped up for transmission to reduce line loss, and stepped down for distribution to customers. Say step-up when the secondary voltage is higher. Handout 12, Section 1, works the turns ratio.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between real power and reactive power?",
+    "input": "",
+    "output": "Real power is the part of the power that does net work, converted to heat, light or shaft torque, measured in watts or, for large equipment, kilowatts. Reactive power is exchanged back and forth between the supply and energy-storing elements such as inductors and capacitors; it does no net work, is measured in var, and it still loads the cables, transformer and generator. In a resistive load all the power is real; in a motor much of the current is reactive. Say reactive when the energy is only stored and returned. Handout 12, Section 2, draws the power triangle.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between active power and apparent power, or what is power factor?",
+    "input": "",
+    "output": "Apparent power is the product of the RMS voltage and the RMS current supplied, in volt-amperes, and it sizes cables and transformers. Real or active power is the part that does work, in watts. Their ratio is the power factor, the cosine of the phase angle between voltage and current, between zero and one. A low power factor from inductive loads means a larger current for the same real power, so more losses and capacity. Correction uses capacitor banks. Say power factor when quoting that ratio. Handout 12, Section 2, gives the triangle.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a star and a delta connection?",
+    "input": "",
+    "output": "Both are three-phase winding arrangements. In a star connection one end of each phase winding is joined at a common neutral point, so the line voltage is root three times the phase voltage and the line current equals the phase current. In a delta connection the windings are joined end to end in a triangle, so the line voltage equals the phase voltage and the line current is root three times the phase current. Star-delta starting uses this to limit the starting current. Say star when the windings meet at a neutral. Handout 12, Section 3, draws both with the ratios.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a synchronous and an induction motor?",
+    "input": "",
+    "output": "A synchronous motor's rotor turns at exactly the synchronous speed set by the supply frequency and the number of pole pairs, because the rotor field locks to the stator field, and it needs direct-current excitation or permanent magnets. Large generators are synchronous machines run as motors in reverse. An induction motor's rotor turns slightly slower than the synchronous speed, the slip, because the current in the rotor is induced by the difference, so it needs no brushes or magnets and is rugged and cheap. Say induction for the slip. Handout 12, Section 4, compares their torque-speed curves.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between kW and kWh?",
+    "input": "",
+    "output": "The kilowatt is a unit of power, the rate at which energy is used or delivered at an instant; the kilowatt-hour is a unit of energy, the power integrated over time, so one kilowatt acting for one hour is one kilowatt-hour. A 2 kW heater running for three hours uses 6 kWh. Meters are read and billed in kilowatt-hours, while a motor is rated in kilowatts. Say kWh for the quantity of energy and kW for the rate at which it is used. Handout 12, Section 2, includes the conversion for the example.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between base load and peak load?",
+    "input": "",
+    "output": "Base load is the minimum demand that persists around the clock, and it is met by plants that run steadily and cheaply, such as large thermal, nuclear or hydro units. Peak load is the highest demand of the day or year, and it is met by plants that can start and stop quickly, such as gas turbines, or by storage and demand response. The load duration curve separates the two. So a plant's role depends on how long it runs, not only how much it can produce. Say base load for the continuous floor of demand. Handout 12, Section 5, ranks plants on the load duration curve.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between grid-tied and islanded operation?",
+    "input": "",
+    "output": "A grid-tied converter or generator is synchronised with the public grid and takes its voltage and frequency as given, exporting power to the grid or drawing from it; the grid, with its large inertia, absorbs any imbalance. An islanded system, also called off-grid, supplies a local network on its own, so it must hold its own voltage and frequency and balance generation against load by itself, usually with storage. Grid-tied inverters must detect islanding and disconnect for safety. Say islanded when there is no grid to lean on. Handout 12, Section 5, lists the control differences.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a fire-tube and a water-tube boiler?",
+    "input": "",
+    "output": "In a fire-tube boiler the hot combustion gases pass through tubes surrounded by water inside the shell, so the water volume is large, the steam is produced quickly and the pressure is limited, which suits small workshops and, in the past, steam locomotives. In a water-tube boiler the water is inside the tubes and the hot gas passes around them, so the pressure and the size can be much greater and the drum contains less water, which is safer and faster to raise steam. Say fire-tube for compact low-pressure and water-tube for large high-pressure. Handout 6, Section 5, shows both sections.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a turbine and a compressor?",
+    "input": "",
+    "output": "Both are rotating machines that exchange work with a fluid, but in opposite directions. A turbine expands a high-pressure fluid to a lower pressure and extracts work, so the fluid's pressure and temperature fall along the flow. A compressor raises the pressure of a fluid and consumes work, so the temperature rises, which is why compressor discharge is hot. In a gas turbine the compressor sits at the front, the combustor in the middle, and the turbine at the back drives both the compressor and the load. Say turbine when work comes out. Handout 6, Section 5, labels the stations.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between parallel-flow and counter-flow heat exchangers?",
+    "input": "",
+    "output": "In a parallel-flow exchanger the hot and cold streams enter at the same end and run in the same direction, so the cold outlet can never exceed the hot outlet and the temperature difference falls along the length. In a counter-flow exchanger the streams run in opposite directions, so the cold outlet can be hotter than the hot outlet and the difference stays more uniform, giving higher effectiveness for the same area. Most compact exchangers are arranged in counter-flow. Say counter-flow when the outlet temperatures are demanding. Handout 6, Section 6, plots the temperature profiles.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between pump head and pressure?",
+    "input": "",
+    "output": "Pump head is the energy the pump adds per unit weight of fluid, expressed as a height in metres of the pumped liquid, so it is independent of the liquid's density. Pressure is that energy per unit volume, force per area in pascals, equal to density times gravity times head, so it does depend on density. A pump rated at 30 m delivers about 294 kPa with water but more with a dense brine. Say head when the pump curve is the subject, since it holds across fluids. Handout 4, Section 6, converts between the two.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between an evaporator and a condenser?",
+    "input": "",
+    "output": "Both are heat exchangers in a refrigeration or heat-pump circuit, and the names describe what happens to the refrigerant inside them. In the evaporator the low-pressure refrigerant absorbs heat from the space being cooled and boils, so it provides the cooling. In the condenser the high-pressure refrigerant rejects heat to the surroundings and condenses. The refrigerant-side phase change names the component, not the fluid outside. In a heat pump in heating mode the roles of the two coil positions swap. Handout 6, Section 6, draws the circuit.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between the higher and the lower heating value of a fuel?",
+    "input": "",
+    "output": "Both are the heat released by complete combustion of a unit of fuel, and they differ over the water formed in the products. The higher heating value counts the latent heat recovered when that water vapour condenses to liquid; the lower heating value excludes it, leaving the water as vapour. For natural gas the difference is about ten per cent. Gas turbines quote the lower heating value because the exhaust leaves hot, while European boiler ratings often use the higher. Say which one the figure is quoted on. Handout 6, Section 4, states the convention.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a tolerance and a clearance?",
+    "input": "",
+    "output": "Tolerance is the permitted deviation of a dimension from its nominal value, a limit on manufacturing, for example a shaft diameter of 20 plus or minus 0.02 mm. Clearance is the actual gap between two assembled parts, the hole diameter minus the shaft diameter, so it is a result of the fits and the tolerances, not a manufacturing limit. A designer sets tolerances and then checks the worst-case clearance from them. Say tolerance for a single dimension and clearance for the gap between mating parts. Handout 3, Section 5, works the stack-up.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a clearance fit and an interference fit?",
+    "input": "",
+    "output": "In a clearance fit the shaft is always smaller than the hole within the tolerance ranges, so the parts can slide or rotate, as a journal in a bearing, and the clearance gives room for lubricant. In an interference fit the shaft is slightly larger than the hole, so the parts must be pressed or thermally expanded and seated, and friction across the contact transmits torque without play. A transition fit may come out either way. Say interference when torque is carried by the fit itself. Handout 3, Section 5, gives the tolerance bands.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between casting and forging?",
+    "input": "",
+    "output": "In casting molten metal is poured into a mould and solidifies in the shape of the cavity, so complex shapes and internal passages are possible, but shrinkage porosity can remain and the as-cast grain is coarse. In forging the metal is deformed while hot by compressive blows or presses, so the grain flows along the shape and the part is denser and tougher, which is why shafts, connecting rods and crane hooks are forged. Say casting for shape and forging for strength. Handout 5, Section 5, compares the grain structure.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between welding and brazing?",
+    "input": "",
+    "output": "In welding the base metal itself is melted at the joint, usually with a filler of similar composition, so the joint becomes part of the parent material and its strength is comparable to it. In brazing only the filler metal is melted, at a temperature lower than the melting point of the base metal, and it fills the joint by capillary action, so the base metal is not melted, distortion is less and dissimilar metals can be joined, but the joint is weaker if it has to carry high stress. Say brazing when the base metal must not melt. Handout 5, Section 5, gives the temperature ranges.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between turning and milling?",
+    "input": "",
+    "output": "In turning the workpiece rotates and a single-point tool cuts a stationary surface, so the shapes produced are cylindrical, such as shafts, bushings and threads, and the machine is a lathe. In milling the workpiece is stationary and a multi-tooth cutter rotates, producing flat surfaces, slots, pockets and profiles, and the machine is a milling machine. The distinguishing question is which one rotates. Say turning for round parts and milling for flats and slots. Handout 5, Section 6, shows both setups.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between additive and subtractive manufacturing?",
+    "input": "",
+    "output": "Additive manufacturing builds a part by adding material layer upon layer from a digital model, as in fused deposition, powder-bed fusion or resin curing, so material waste is low and internal features and structures are possible that are hard to machine, but the surface finish and build speed are limited. Subtractive manufacturing starts from a solid block and cuts material away, as turning and milling do, giving tight tolerances and good surfaces with more waste. Say additive when the geometry is too complex to machine. Handout 5, Section 6, compares cost against quantity.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between quality control and quality assurance?",
+    "input": "",
+    "output": "Quality control is the inspection and testing of products to detect defects, for example measuring a sample of parts against the drawing and rejecting those out of tolerance. Quality assurance is the wider set of processes designed to prevent defects from occurring at all, for example supplier qualification, design review, documented procedures and calibration of instruments. So quality control detects after the fact and quality assurance builds the process that makes defects unlikely. Say control for inspection results and assurance for the system around them. Handout 5, Section 7, lists the documents each requires.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between calibration and verification?",
+    "input": "",
+    "output": "Calibration compares an instrument's indication with a reference standard of higher accuracy and records the relation, giving numbers, an error curve and a measurement uncertainty; adjusting the instrument to reduce error may or may not follow. Verification checks that the instrument performs within the required limits and gives a pass or fail decision, often after an adjustment. So calibration produces the evidence and verification uses it to decide whether the instrument may be used. Say calibration when you want the numbers, verification when you want the statement of conformity. Handout 9, Section 3, shows a calibration certificate.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between preventive and corrective maintenance?",
+    "input": "",
+    "output": "Preventive maintenance is done on a schedule or after a set amount of use, before failure occurs, for example replacing a bearing after a given number of running hours or greasing it every month. Corrective maintenance is done after a defect is found or a failure has happened, and its cost and downtime are less predictable. Condition-based or predictive maintenance sits between them, acting when a measured condition such as vibration or temperature drifts. Say preventive when the trigger is the calendar or usage counter. Handout 5, Section 7, gives the maintenance schedule.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a prototype and a pilot production run?",
+    "input": "",
+    "output": "A prototype is one or a few units built to test the design and the concept, usually by hand or with soft tooling, so tolerances and surface finish may be loose and the aim is learning. A pilot run is a small series on or near production tooling, used to check the process, the suppliers and the yield before full manufacture starts. The prototype answers whether the design can work; the pilot run answers whether it can be made repeatedly. Say pilot run when you mean a small production batch used to prove the process. Handout 5, Section 7, sets out the gate review between them.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between an abstract and an executive summary?",
+    "input": "",
+    "output": "An abstract is a short paragraph at the head of a research paper, usually a hundred to two hundred and fifty words, giving the problem, method, results and conclusion so that a reader can decide whether to read on and an indexing service can store it. An executive summary stands at the front of a technical or business report and is written for a decision maker, so it emphasises conclusions, recommendations, cost and risk, may not describe methods in detail, and can be longer. Say executive summary when the reader will act on it. Handout 11, Section 5, gives a checklist for each.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a method and a methodology?",
+    "input": "",
+    "output": "A method is the concrete procedure you followed: the apparatus, the specimens, the sequence of measurements and the equations applied. Methodology is the reasoning framework behind those choices, the design logic that justifies why this method answers the question and what its limits are. So a paper's Methods section says what you did, while a discussion of methodology explains why this way of doing it is appropriate. Do not write methodology when you simply mean the method section. Handout 11, Section 1, shows a methodology paragraph.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between results and discussion?",
+    "input": "",
+    "output": "The results report what was observed: the numbers, the figures, the tests of significance, stated without the explanation of why they came out that way. The discussion interprets those results: what they mean, how they compare with previous work, what mechanism could produce them, which limitations qualify them and what follows for practice. So keep the causal claim out of the results text and put it in the discussion, where the evidence can be weighed. Say discussion when you are interpreting. Handout 11, Section 2, annotates a short results section.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a citation and a reference?",
+    "input": "",
+    "output": "A citation is the short pointer inside the text that marks where a claim comes from, written as an author and year or a number in square brackets, as in the course handouts. A reference is the full bibliographic entry in the list at the end, giving authors, title, journal or book, year, volume and pages or a DOI, so that the reader can find the source. Every citation must have a matching reference and every reference must be cited; a list entry with no citation is a leftover, and a citation with no entry is an error. Handout 11, Section 4, shows the pairing.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between an assumption and an approximation?",
+    "input": "",
+    "output": "An assumption is a premise you accept as true for the analysis to proceed, such as steady state, negligible friction or uniform temperature; if it is false the conclusion may fail, and it should be stated and justified. An approximation is a simplification of the mathematics or of a value, such as taking g as 10 metres per second squared, and its error can usually be bounded. So an assumption limits the validity of a result and an approximation limits its accuracy. Say assumed when it is a modelling premise. Handout 11, Section 1, lists the assumptions for the worked problem with their justification.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a simulation and an experiment?",
+    "input": "",
+    "output": "A simulation solves a mathematical model of the system numerically, so it can give the field everywhere at once and cost little per run, but its results are only as good as the model, the boundary conditions and the material data entered. An experiment measures the real system through instruments, so it includes every unmodelled effect, but sensors are limited, and the test set-up and repeatability constrain it. The two are complementary: validate the simulation against the experiment, then use the simulation for cases you cannot test. Say simulation when the numbers come from a model. Handout 11, Section 3, compares the two for a heat-transfer case.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a specification and a standard?",
+    "input": "",
+    "output": "A specification states the requirements for a particular product, system or project, for example an output of 24 V at 5 A, an operating range of 0 to 50 degrees and a housing to be sealed, and it is usually written by the customer or designer for that case. A standard is a document, often national or international, that sets out agreed rules, terminology, test methods or performance classes for a field, for instance an IEC or GB standard. A specification often cites a standard to show how compliance is to be demonstrated. Say specification for the requirement and standard for the rule it refers to. Handout 12, Section 6, shows a specification clause that cites a standard.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  },
+  {
+    "instruction": "What is the difference between a standard and a regulation?",
+    "input": "",
+    "output": "A standard is a technical document, written by consensus in a standards body, that sets out rules, test methods, terminology or performance, and compliance is in principle voluntary. A regulation is a legal requirement issued by a government or an authority, and compliance is compulsory; penalties apply for failure. The connection is that a regulation often references a standard, so the standard becomes mandatory for anyone the regulation covers. Say regulation when the force of law is behind it. Handout 12, Section 6, traces one directive back to the standard it cites.",
+    "category": "teacher_style",
+    "scenario": "term distinction with worked contrast and handout pointer"
+  }
+]

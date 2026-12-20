@@ -1,0 +1,27 @@
+# ASR configuration — matches the reported offline evaluation.
+model:
+  base_model: "openai/whisper-large-v3"
+  serving_runtime: "ctranslate2"        # faster-whisper engine over CTranslate2
+  adapter:
+    method: "lora"
+    rank: 8
+    alpha: 16
+    target_modules: ["q_proj", "v_proj"]
+    epochs: 3
+    learning_rate: 1e-4
+  precision: "float16"
+
+vad:
+  threshold: 0.5
+  close_frames: 3                       # consecutive below-threshold frames close the turn
+
+data:
+  finetune_range: [1, 11000]            # LJSpeech clip indices used for LoRA
+  heldout_range: [11001, 13100]         # 2,100 disjoint evaluation clips
+  heldout_count: 2100
+
+evaluation:
+  metric: "wer"                          # word error rate over tokens
+  delay_metric: "end_of_speech_to_transcript"
+  bootstrap_resamples: 2000
+  confidence_interval: 0.95

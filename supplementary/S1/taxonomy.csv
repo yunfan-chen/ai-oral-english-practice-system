@@ -1,0 +1,8 @@
+category,description
+definition,Asks for the meaning or definition of a term or concept.
+concept,Asks for a property or behavior of a mechanism or layer.
+procedural,Asks where to read a value or what step to take.
+comparison,Compares two terms, quantities or methods.
+application,Applies a concept to a given engineering situation.
+calculation,Requires a numerical result from supplied data.
+terminology,Checks the correct English term for a technical object or quantity.

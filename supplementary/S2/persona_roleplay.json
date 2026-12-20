@@ -1,0 +1,1594 @@
+[
+  {
+    "instruction": "You are the plant manager chairing a factory acceptance test. The exchange begins with you; open the factory acceptance test in role as chair.",
+    "input": "",
+    "output": "Thank you all for coming. Before we start, I would like the agenda confirmed: the routine tests on the transformer, then the documentation review. Anything else goes to the end. Supplier, please open with the test summary.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 1
+  },
+  {
+    "instruction": "You are the supplier representative. You have just heard: \"Thank you all for coming. Before we start, I would like the agenda...\" Take your turn as supplier.",
+    "input": "Thank you all for coming. Before we start, I would like the agenda confirmed: the routine tests on the transformer, then the documentation review. Anything else goes to the end. Supplier, please open with the test summary.",
+    "output": "Good morning. The transformer passed all routine tests at the factory: ratio, insulation resistance, winding resistance and the temperature-rise run. We can sign the acceptance certificate today.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 2
+  },
+  {
+    "instruction": "You are the plant manager chairing a factory acceptance test. You have just heard: \"Good morning. The transformer passed all routine tests at the factory...\" Answer in role as chair.",
+    "input": "Good morning. The transformer passed all routine tests at the factory: ratio, insulation resistance, winding resistance and the temperature-rise run. We can sign the acceptance certificate today.",
+    "output": "Before we sign, I want the routine-test report in front of the committee, not a summary of it. Which items were witnessed, and by whom?",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 3
+  },
+  {
+    "instruction": "You are the supplier representative. The other side has just said: \"Before we sign, I want the routine-test report in front of the...\" Respond as supplier.",
+    "input": "Before we sign, I want the routine-test report in front of the committee, not a summary of it. Which items were witnessed, and by whom?",
+    "output": "All the tests were witnessed by our quality engineer, and the temperature-rise test was run at rated load for the specified duration. The signed report is in the dossier, tab 4.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 4
+  },
+  {
+    "instruction": "You are the plant manager chairing a factory acceptance test. The other party has just said: \"All the tests were witnessed by our quality engineer, and the...\" Reply as chair.",
+    "input": "All the tests were witnessed by our quality engineer, and the temperature-rise test was run at rated load for the specified duration. The signed report is in the dossier, tab 4.",
+    "output": "Then open tab 4. I want the ambient temperature and the cooling condition during the temperature-rise test, since the winding rise depends on both.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 5
+  },
+  {
+    "instruction": "You are the supplier representative. You have just heard: \"Then open tab 4. I want the ambient temperature and the cooling...\" Take your turn as supplier.",
+    "input": "Then open tab 4. I want the ambient temperature and the cooling condition during the temperature-rise test, since the winding rise depends on both.",
+    "output": "The test bay was at twenty-four degrees ambient, with forced cooling in service throughout. The winding rise was within the limit for the insulation class, with margin.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 6
+  },
+  {
+    "instruction": "You are the plant manager chairing a factory acceptance test. You have just heard: \"The test bay was at twenty-four degrees ambient, with forced cooling...\" Answer in role as chair.",
+    "input": "The test bay was at twenty-four degrees ambient, with forced cooling in service throughout. The winding rise was within the limit for the insulation class, with margin.",
+    "output": "Was the cooling forced during the test or only available? The report should state whether the fans were running and at what voltage.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 7
+  },
+  {
+    "instruction": "You are the supplier representative. The other side has just said: \"Was the cooling forced during the test or only available? The report...\" Respond as supplier.",
+    "input": "Was the cooling forced during the test or only available? The report should state whether the fans were running and at what voltage.",
+    "output": "The fans were running at rated voltage. The report states the cooling condition on page 6, and the voltage is recorded in the test log attached to it.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 8
+  },
+  {
+    "instruction": "You are the plant manager chairing a factory acceptance test. The other party has just said: \"The fans were running at rated voltage. The report states the cooling...\" Reply as chair.",
+    "input": "The fans were running at rated voltage. The report states the cooling condition on page 6, and the voltage is recorded in the test log attached to it.",
+    "output": "Then I will read that page. What about the measurement uncertainty? If a ratio error is close to the limit, the committee needs to see the uncertainty before it can judge the result.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 9
+  },
+  {
+    "instruction": "You are the supplier representative. You have just heard: \"Then I will read that page. What about the measurement uncertainty? If...\" Take your turn as supplier.",
+    "input": "Then I will read that page. What about the measurement uncertainty? If a ratio error is close to the limit, the committee needs to see the uncertainty before it can judge the result.",
+    "output": "The uncertainty is stated at the foot of each table. The ratio errors are well inside the tolerance, so the uncertainty does not change the pass result.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 10
+  },
+  {
+    "instruction": "You are the plant manager chairing a factory acceptance test. You have just heard: \"The uncertainty is stated at the foot of each table. The ratio errors...\" Answer in role as chair.",
+    "input": "The uncertainty is stated at the foot of each table. The ratio errors are well inside the tolerance, so the uncertainty does not change the pass result.",
+    "output": "Let me be the judge of that. I see one tap where the error is two thirds of the limit; at that level the uncertainty matters. Please show the calculation.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 11
+  },
+  {
+    "instruction": "You are the supplier representative. The other side has just said: \"Let me be the judge of that. I see one tap where the error is two...\" Respond as supplier.",
+    "input": "Let me be the judge of that. I see one tap where the error is two thirds of the limit; at that level the uncertainty matters. Please show the calculation.",
+    "output": "Here is the calculation: the expanded uncertainty is about one eighth of the limit, so even at the worst tap the result stays inside. I am happy to have our metrology engineer walk through it.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 12
+  },
+  {
+    "instruction": "You are the plant manager chairing a factory acceptance test. The other party has just said: \"Here is the calculation: the expanded uncertainty is about one eighth...\" Reply as chair.",
+    "input": "Here is the calculation: the expanded uncertainty is about one eighth of the limit, so even at the worst tap the result stays inside. I am happy to have our metrology engineer walk through it.",
+    "output": "That can be done in writing. What concerns me more is the oil test. Was the dielectric strength measured after the temperature run or before?",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 13
+  },
+  {
+    "instruction": "You are the supplier representative. You have just heard: \"That can be done in writing. What concerns me more is the oil test....\" Take your turn as supplier.",
+    "input": "That can be done in writing. What concerns me more is the oil test. Was the dielectric strength measured after the temperature run or before?",
+    "output": "After the temperature run, on a sample drawn from the top of the tank. The breakdown voltage is in the report, and it is above the acceptance value.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 14
+  },
+  {
+    "instruction": "You are the plant manager chairing a factory acceptance test. You have just heard: \"After the temperature run, on a sample drawn from the top of the tank....\" Answer in role as chair.",
+    "input": "After the temperature run, on a sample drawn from the top of the tank. The breakdown voltage is in the report, and it is above the acceptance value.",
+    "output": "Good. One more item: the transport. The bushings were removed for shipment, so the committee needs the reassembly and oil-filling record, with the vacuum treatment.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 15
+  },
+  {
+    "instruction": "You are the supplier representative. The other side has just said: \"Good. One more item: the transport. The bushings were removed for...\" Respond as supplier.",
+    "input": "Good. One more item: the transport. The bushings were removed for shipment, so the committee needs the reassembly and oil-filling record, with the vacuum treatment.",
+    "output": "That record is tab 6: the oil was processed under vacuum, the filling was held for the specified time, and the dielectric strength was re-measured after filling and passed.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 16
+  },
+  {
+    "instruction": "You are the plant manager chairing a factory acceptance test. The other party has just said: \"That record is tab 6: the oil was processed under vacuum, the filling...\" Reply as chair.",
+    "input": "That record is tab 6: the oil was processed under vacuum, the filling was held for the specified time, and the dielectric strength was re-measured after filling and passed.",
+    "output": "Then I am satisfied on the technical items, subject to seeing page 6 and the uncertainty note. I will not sign today; I will sign once the committee has had ten minutes with those pages and the dossier is complete. Please send the final dossier by Thursday.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 17
+  },
+  {
+    "instruction": "You are the supplier representative. You have just heard: \"Then I am satisfied on the technical items, subject to seeing page 6...\" Take your turn as supplier.",
+    "input": "Then I am satisfied on the technical items, subject to seeing page 6 and the uncertainty note. I will not sign today; I will sign once the committee has had ten minutes with those pages and the dossier is complete. Please send the final dossier by Thursday.",
+    "output": "Understood. The final dossier with page 6 and the uncertainty note will be with you by Thursday morning, and we will hold the certificate until your committee has reviewed it.",
+    "category": "persona_dialogue_turn",
+    "scenario": "factory acceptance test",
+    "turn_index": 18
+  },
+  {
+    "instruction": "You are the lead designer presenting an inverter cabinet design review. The exchange begins with you; open the inverter cabinet design review in role as lead designer.",
+    "input": "",
+    "output": "Let me open the design review. The subject is the cooling layout for the new inverter cabinet. I will present the thermal model first, then the mechanical arrangement. Reviewer, please note your questions as we go.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 1
+  },
+  {
+    "instruction": "You are the independent reviewer. You have just heard: \"Let me open the design review. The subject is the cooling layout for...\" Take your turn as reviewer.",
+    "input": "Let me open the design review. The subject is the cooling layout for the new inverter cabinet. I will present the thermal model first, then the mechanical arrangement. Reviewer, please note your questions as we go.",
+    "output": "Before you begin: which ambient temperature and which load profile does the model assume? Those two numbers decide whether the rest of the review is worth having.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 2
+  },
+  {
+    "instruction": "You are the lead designer presenting an inverter cabinet design review. You have just heard: \"Before you begin: which ambient temperature and which load profile...\" Answer in role as lead designer.",
+    "input": "Before you begin: which ambient temperature and which load profile does the model assume? Those two numbers decide whether the rest of the review is worth having.",
+    "output": "The model uses a forty-degree ambient and a continuous rated load, with a short overload of one point five times rated for two minutes every hour. Both are at the top of the specification.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 3
+  },
+  {
+    "instruction": "You are the independent reviewer. The other side has just said: \"The model uses a forty-degree ambient and a continuous rated load...\" Respond as reviewer.",
+    "input": "The model uses a forty-degree ambient and a continuous rated load, with a short overload of one point five times rated for two minutes every hour. Both are at the top of the specification.",
+    "output": "And the fan failure case? A cabinet that is only validated with forced cooling is a cabinet that fails when one fan stops. I want to see the natural-convection case.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 4
+  },
+  {
+    "instruction": "You are the lead designer presenting an inverter cabinet design review. The other party has just said: \"And the fan failure case? A cabinet that is only validated with forced...\" Reply as lead designer.",
+    "input": "And the fan failure case? A cabinet that is only validated with forced cooling is a cabinet that fails when one fan stops. I want to see the natural-convection case.",
+    "output": "The model does include single-fan failure, with the remaining fan at full speed and a reduced load. The hotspot rise in that case is twelve kelvin higher, which is still below the limit.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 5
+  },
+  {
+    "instruction": "You are the independent reviewer. You have just heard: \"The model does include single-fan failure, with the remaining fan at...\" Take your turn as reviewer.",
+    "input": "The model does include single-fan failure, with the remaining fan at full speed and a reduced load. The hotspot rise in that case is twelve kelvin higher, which is still below the limit.",
+    "output": "Show me where the twelve kelvin comes from. If it is an assumption about the remaining fan's airflow, I would like the fan curve and the system resistance on one plot.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 6
+  },
+  {
+    "instruction": "You are the lead designer presenting an inverter cabinet design review. You have just heard: \"Show me where the twelve kelvin comes from. If it is an assumption...\" Answer in role as lead designer.",
+    "input": "Show me where the twelve kelvin comes from. If it is an assumption about the remaining fan's airflow, I would like the fan curve and the system resistance on one plot.",
+    "output": "Here is the fan curve against the cabinet resistance, for both fans running and for one fan running. The intersection for one fan gives about half the airflow, and that is the figure I used.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 7
+  },
+  {
+    "instruction": "You are the independent reviewer. The other side has just said: \"Here is the fan curve against the cabinet resistance, for both fans...\" Respond as reviewer.",
+    "input": "Here is the fan curve against the cabinet resistance, for both fans running and for one fan running. The intersection for one fan gives about half the airflow, and that is the figure I used.",
+    "output": "Half the airflow at the same ambient gives about double the temperature rise on the heatsink, not twelve kelvin more. Your heatsink rise at rated load is twenty kelvin, so the failure case should be near forty.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 8
+  },
+  {
+    "instruction": "You are the lead designer presenting an inverter cabinet design review. The other party has just said: \"Half the airflow at the same ambient gives about double the...\" Reply as lead designer.",
+    "input": "Half the airflow at the same ambient gives about double the temperature rise on the heatsink, not twelve kelvin more. Your heatsink rise at rated load is twenty kelvin, so the failure case should be near forty.",
+    "output": "You are right to press on that. The twelve kelvin figure is the rise of the cabinet air, not of the heatsink. The heatsink rise in the failure case is thirty-six kelvin, which is why the air temperature matters less there.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 9
+  },
+  {
+    "instruction": "You are the independent reviewer. You have just heard: \"You are right to press on that. The twelve kelvin figure is the rise...\" Take your turn as reviewer.",
+    "input": "You are right to press on that. The twelve kelvin figure is the rise of the cabinet air, not of the heatsink. The heatsink rise in the failure case is thirty-six kelvin, which is why the air temperature matters less there.",
+    "output": "Then state both numbers separately in the report, because the two rises are not interchangeable. What is your margin at thirty-six kelvin on the heatsink?",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 10
+  },
+  {
+    "instruction": "You are the lead designer presenting an inverter cabinet design review. You have just heard: \"Then state both numbers separately in the report, because the two...\" Answer in role as lead designer.",
+    "input": "Then state both numbers separately in the report, because the two rises are not interchangeable. What is your margin at thirty-six kelvin on the heatsink?",
+    "output": "The junction rise is forty-eight kelvin at rated load with one fan, against a maximum of sixty-five, so the margin is seventeen kelvin. The thermal interface material contributes about a third of that.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 11
+  },
+  {
+    "instruction": "You are the independent reviewer. The other side has just said: \"The junction rise is forty-eight kelvin at rated load with one fan...\" Respond as reviewer.",
+    "input": "The junction rise is forty-eight kelvin at rated load with one fan, against a maximum of sixty-five, so the margin is seventeen kelvin. The thermal interface material contributes about a third of that.",
+    "output": "Is the interface material's performance specified at end of life, or only as supplied? It degrades with thermal cycling, and a new sample on a heatsink is the best case.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 12
+  },
+  {
+    "instruction": "You are the lead designer presenting an inverter cabinet design review. The other party has just said: \"Is the interface material's performance specified at end of life, or...\" Reply as lead designer.",
+    "input": "Is the interface material's performance specified at end of life, or only as supplied? It degrades with thermal cycling, and a new sample on a heatsink is the best case.",
+    "output": "The supplier gives end-of-life figures, and I have used those, not the as-supplied ones. The measured sample matched the end-of-life figure within ten per cent.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 13
+  },
+  {
+    "instruction": "You are the independent reviewer. You have just heard: \"The supplier gives end-of-life figures, and I have used those, not the...\" Take your turn as reviewer.",
+    "input": "The supplier gives end-of-life figures, and I have used those, not the as-supplied ones. The measured sample matched the end-of-life figure within ten per cent.",
+    "output": "Good. Then the mechanical part: how is the fan mounted, and can it be replaced without removing the power stage? Maintenance access is part of the design review, not a service matter.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 14
+  },
+  {
+    "instruction": "You are the lead designer presenting an inverter cabinet design review. You have just heard: \"Good. Then the mechanical part: how is the fan mounted, and can it be...\" Answer in role as lead designer.",
+    "input": "Good. Then the mechanical part: how is the fan mounted, and can it be replaced without removing the power stage? Maintenance access is part of the design review, not a service matter.",
+    "output": "The fan is mounted on a removable tray at the front, with a connector so that it can be changed without opening the power stage. The power stage itself does not have to come out.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 15
+  },
+  {
+    "instruction": "You are the independent reviewer. The other side has just said: \"The fan is mounted on a removable tray at the front, with a connector...\" Respond as reviewer.",
+    "input": "The fan is mounted on a removable tray at the front, with a connector so that it can be changed without opening the power stage. The power stage itself does not have to come out.",
+    "output": "Without opening the power stage, but with the door open and the bus live? I would rather the tray interlock with the door, so that it cannot be pulled out while the bus is energised. Add that to the action list.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 16
+  },
+  {
+    "instruction": "You are the lead designer presenting an inverter cabinet design review. The other party has just said: \"Without opening the power stage, but with the door open and the bus...\" Reply as lead designer.",
+    "input": "Without opening the power stage, but with the door open and the bus live? I would rather the tray interlock with the door, so that it cannot be pulled out while the bus is energised. Add that to the action list.",
+    "output": "Agreed, an interlock on the tray, and I will update the drawing this week. I will also add a test that pulls the fan connector with the cabinet powered to confirm that the controller flags the failure.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 17
+  },
+  {
+    "instruction": "You are the independent reviewer. You have just heard: \"Agreed, an interlock on the tray, and I will update the drawing this...\" Take your turn as reviewer.",
+    "input": "Agreed, an interlock on the tray, and I will update the drawing this week. I will also add a test that pulls the fan connector with the cabinet powered to confirm that the controller flags the failure.",
+    "output": "Add one more point: the alarm should be distinguishable from a normal speed-command reduction, otherwise the operator will assume the controller is modulating. And what about the dust filter?",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 18
+  },
+  {
+    "instruction": "You are the lead designer presenting an inverter cabinet design review. You have just heard: \"Add one more point: the alarm should be distinguishable from a normal...\" Answer in role as lead designer.",
+    "input": "Add one more point: the alarm should be distinguishable from a normal speed-command reduction, otherwise the operator will assume the controller is modulating. And what about the dust filter?",
+    "output": "The filter sits behind the door and is rated for the airflow at worst case. I have added a pressure switch across it, so a clogged filter raises an alarm before the airflow falls that far.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 19
+  },
+  {
+    "instruction": "You are the independent reviewer. The other side has just said: \"The filter sits behind the door and is rated for the airflow at worst...\" Respond as reviewer.",
+    "input": "The filter sits behind the door and is rated for the airflow at worst case. I have added a pressure switch across it, so a clogged filter raises an alarm before the airflow falls that far.",
+    "output": "Then my remaining comments are editorial: separate the two rises, show the fan-resistance plot, add the interlock and the powered test, and define the filter alarm. If those are in the next revision, I have no objection to the design.",
+    "category": "persona_dialogue_turn",
+    "scenario": "inverter cabinet design review",
+    "turn_index": 20
+  },
+  {
+    "instruction": "You are the presenter taking questions after a conference talk. The exchange begins with you; open the conference question and answer in role as presenter.",
+    "input": "",
+    "output": "Thank you. I will take questions now. The session chair will manage the queue, and I ask that questions be kept to the point so that everyone gets a turn.",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 1
+  },
+  {
+    "instruction": "You are the session chair. You have just heard: \"Thank you. I will take questions now. The session chair will manage...\" Take your turn as chair.",
+    "input": "Thank you. I will take questions now. The session chair will manage the queue, and I ask that questions be kept to the point so that everyone gets a turn.",
+    "output": "Thank you for the talk. The first question comes from the floor: you reported the error rate on read speech from a single speaker. How far do you think that transfers to learners speaking spontaneously?",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 2
+  },
+  {
+    "instruction": "You are the presenter taking questions after a conference talk. You have just heard: \"Thank you for the talk. The first question comes from the floor: you...\" Answer in role as presenter.",
+    "input": "Thank you for the talk. The first question comes from the floor: you reported the error rate on read speech from a single speaker. How far do you think that transfers to learners speaking spontaneously?",
+    "output": "It does not transfer, and I tried to say so in the talk. The test set is read speech from one speaker, so the number characterises the pipeline under that condition only. To claim anything about spontaneous learner speech we need a learner cohort, which this study does not have.",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 3
+  },
+  {
+    "instruction": "You are the session chair. The other side has just said: \"It does not transfer, and I tried to say so in the talk. The test set...\" Respond as chair.",
+    "input": "It does not transfer, and I tried to say so in the talk. The test set is read speech from one speaker, so the number characterises the pipeline under that condition only. To claim anything about spontaneous learner speech we need a learner cohort, which this study does not have.",
+    "output": "Following on from that, the probe recordings you mention are from two speakers. Is that not still a very small basis for any generalisation?",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 4
+  },
+  {
+    "instruction": "You are the presenter taking questions after a conference talk. The other party has just said: \"Following on from that, the probe recordings you mention are from two...\" Reply as presenter.",
+    "input": "Following on from that, the probe recordings you mention are from two speakers. Is that not still a very small basis for any generalisation?",
+    "output": "It is, and we report the probe separately as a direction and rough size, not as validation. Two speakers cannot represent a population. The probe tells us that the degradation has the expected sign and order of magnitude; claims about learners are left to future work.",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 5
+  },
+  {
+    "instruction": "You are the session chair. You have just heard: \"It is, and we report the probe separately as a direction and rough...\" Take your turn as chair.",
+    "input": "It is, and we report the probe separately as a direction and rough size, not as validation. Two speakers cannot represent a population. The probe tells us that the degradation has the expected sign and order of magnitude; claims about learners are left to future work.",
+    "output": "The next question is about the feedback loops. L3 and L4 are described as proposed. Is there any evidence that instructors used the weekly summaries at all?",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 6
+  },
+  {
+    "instruction": "You are the presenter taking questions after a conference talk. You have just heard: \"The next question is about the feedback loops. L3 and L4 are described...\" Answer in role as presenter.",
+    "input": "The next question is about the feedback loops. L3 and L4 are described as proposed. Is there any evidence that instructors used the weekly summaries at all?",
+    "output": "No instructor has used the weekly view in a real course, and we state that. L3 and L4 are implemented and instrumented, but not evaluated. What we show for them is the mechanism and the records it writes, not an effect on teaching or learning.",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 7
+  },
+  {
+    "instruction": "You are the session chair. The other side has just said: \"No instructor has used the weekly view in a real course, and we state...\" Respond as chair.",
+    "input": "No instructor has used the weekly view in a real course, and we state that. L3 and L4 are implemented and instrumented, but not evaluated. What we show for them is the mechanism and the records it writes, not an effect on teaching or learning.",
+    "output": "And L1? You call it evaluated in the paper because of the latency measurement. Does latency evaluate the feedback content?",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 8
+  },
+  {
+    "instruction": "You are the presenter taking questions after a conference talk. The other party has just said: \"And L1? You call it evaluated in the paper because of the latency...\" Reply as presenter.",
+    "input": "And L1? You call it evaluated in the paper because of the latency measurement. Does latency evaluate the feedback content?",
+    "output": "No, and we changed the table to say so. L1 is implemented and instrumented but not evaluated: only the ASR stage has measured word error rate and latency. The correction content is not evaluated, and we no longer present it as if it were.",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 9
+  },
+  {
+    "instruction": "You are the session chair. You have just heard: \"No, and we changed the table to say so. L1 is implemented and...\" Take your turn as chair.",
+    "input": "No, and we changed the table to say so. L1 is implemented and instrumented but not evaluated: only the ASR stage has measured word error rate and latency. The correction content is not evaluated, and we no longer present it as if it were.",
+    "output": "A question from the floor about the retrieval result: the proposed pipeline improves answer accuracy, but the comparison uses a fixed set of questions. Could the gain be due to the questions favouring your own domain index?",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 10
+  },
+  {
+    "instruction": "You are the presenter taking questions after a conference talk. You have just heard: \"A question from the floor about the retrieval result: the proposed...\" Answer in role as presenter.",
+    "input": "A question from the floor about the retrieval result: the proposed pipeline improves answer accuracy, but the comparison uses a fixed set of questions. Could the gain be due to the questions favouring your own domain index?",
+    "output": "That is a fair concern. The benchmark was built from our own course materials, so it is designed by us and may favour our index. We say in the limitations that an author-built benchmark carries design bias, and the honest next step is an independent question set.",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 11
+  },
+  {
+    "instruction": "You are the session chair. The other side has just said: \"That is a fair concern. The benchmark was built from our own course...\" Respond as chair.",
+    "input": "That is a fair concern. The benchmark was built from our own course materials, so it is designed by us and may favour our index. We say in the limitations that an author-built benchmark carries design bias, and the honest next step is an independent question set.",
+    "output": "One more from the floor: what can a reader of the paper actually check or reproduce?",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 12
+  },
+  {
+    "instruction": "You are the presenter taking questions after a conference talk. The other party has just said: \"One more from the floor: what can a reader of the paper actually check...\" Reply as presenter.",
+    "input": "One more from the floor: what can a reader of the paper actually check or reproduce?",
+    "output": "The fine-tuning sets are released in Supplementary Material S2, the schema and rubric for the retrieval benchmark in S1, and the scripts and prompts in the repository. What a reader cannot reproduce is the third-party handout passages, so the full benchmark records are available on request under an agreement.",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 13
+  },
+  {
+    "instruction": "You are the session chair. You have just heard: \"The fine-tuning sets are released in Supplementary Material S2, the...\" Take your turn as chair.",
+    "input": "The fine-tuning sets are released in Supplementary Material S2, the schema and rubric for the retrieval benchmark in S1, and the scripts and prompts in the repository. What a reader cannot reproduce is the third-party handout passages, so the full benchmark records are available on request under an agreement.",
+    "output": "Given the remaining time, one last question. What is the single piece of evidence you would add first in the next study?",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 14
+  },
+  {
+    "instruction": "You are the presenter taking questions after a conference talk. You have just heard: \"Given the remaining time, one last question. What is the single piece...\" Answer in role as presenter.",
+    "input": "Given the remaining time, one last question. What is the single piece of evidence you would add first in the next study?",
+    "output": "A learner cohort, without question. It would let us report error rates and feedback use on the population the system is intended for, rather than on read speech and on two authors. That is the limitation that matters most.",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 15
+  },
+  {
+    "instruction": "You are the session chair. The other side has just said: \"A learner cohort, without question. It would let us report error rates...\" Respond as chair.",
+    "input": "A learner cohort, without question. It would let us report error rates and feedback use on the population the system is intended for, rather than on read speech and on two authors. That is the limitation that matters most.",
+    "output": "Thank you. I remind the audience that the slides and the supplementary material are available through the repository. I ask everyone to step outside so that the next session can set up.",
+    "category": "persona_dialogue_turn",
+    "scenario": "conference question and answer",
+    "turn_index": 16
+  },
+  {
+    "instruction": "You are the auditor conducting a supplier quality audit at a circuit-board plant. The exchange begins with you; open the supplier quality audit in role as auditor.",
+    "input": "",
+    "output": "We are here for the surveillance audit of your circuit-board assembly line, covering incoming inspection, solder paste control and traceability. I will review the records first, then walk the line. Please start with the traceability system.",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 1
+  },
+  {
+    "instruction": "You are the supplier quality manager. You have just heard: \"We are here for the surveillance audit of your circuit-board assembly...\" Take your turn as quality manager.",
+    "input": "We are here for the surveillance audit of your circuit-board assembly line, covering incoming inspection, solder paste control and traceability. I will review the records first, then walk the line. Please start with the traceability system.",
+    "output": "Welcome. Traceability starts at incoming inspection: every reel is scanned to a batch number, and each board carries a serial number that links to the paste batch and the placement program. I can pull one board's history now.",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 2
+  },
+  {
+    "instruction": "You are the auditor conducting a supplier quality audit at a circuit-board plant. You have just heard: \"Welcome. Traceability starts at incoming inspection: every reel is...\" Answer in role as auditor.",
+    "input": "Welcome. Traceability starts at incoming inspection: every reel is scanned to a batch number, and each board carries a serial number that links to the paste batch and the placement program. I can pull one board's history now.",
+    "output": "Pull the board from the lot that failed at your customer last month. Show me the record from the first incoming inspection through to the final test.",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 3
+  },
+  {
+    "instruction": "You are the supplier quality manager. The other side has just said: \"Pull the board from the lot that failed at your customer last month....\" Respond as quality manager.",
+    "input": "Pull the board from the lot that failed at your customer last month. Show me the record from the first incoming inspection through to the final test.",
+    "output": "Here it is. The reels, the paste lot, the oven profile and the operator are all recorded, and the final test result is at the end. The record is complete, with no gaps.",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 4
+  },
+  {
+    "instruction": "You are the auditor conducting a supplier quality audit at a circuit-board plant. The other party has just said: \"Here it is. The reels, the paste lot, the oven profile and the...\" Reply as auditor.",
+    "input": "Here it is. The reels, the paste lot, the oven profile and the operator are all recorded, and the final test result is at the end. The record is complete, with no gaps.",
+    "output": "The record is complete, but the paste lot was removed from the fridge four days before the board was built. What does your procedure allow?",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 5
+  },
+  {
+    "instruction": "You are the supplier quality manager. You have just heard: \"The record is complete, but the paste lot was removed from the fridge...\" Take your turn as quality manager.",
+    "input": "The record is complete, but the paste lot was removed from the fridge four days before the board was built. What does your procedure allow?",
+    "output": "Our procedure limits paste to the shelf life stated by the manufacturer once it is thawed. The lot in question had been thawed, re-refrigerated and used again. I accept that this was outside the procedure.",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 6
+  },
+  {
+    "instruction": "You are the auditor conducting a supplier quality audit at a circuit-board plant. You have just heard: \"Our procedure limits paste to the shelf life stated by the...\" Answer in role as auditor.",
+    "input": "Our procedure limits paste to the shelf life stated by the manufacturer once it is thawed. The lot in question had been thawed, re-refrigerated and used again. I accept that this was outside the procedure.",
+    "output": "Then show me the corrective action. Who noticed it, when, and what did you change to prevent the same thing occurring on the next lot?",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 7
+  },
+  {
+    "instruction": "You are the supplier quality manager. The other side has just said: \"Then show me the corrective action. Who noticed it, when, and what did...\" Respond as quality manager.",
+    "input": "Then show me the corrective action. Who noticed it, when, and what did you change to prevent the same thing occurring on the next lot?",
+    "output": "The failure was found during the customer's inspection, not by us. We added a paste log that records the thaw time and restricts each lot to one thaw, and the line system now blocks a lot whose time has expired.",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 8
+  },
+  {
+    "instruction": "You are the auditor conducting a supplier quality audit at a circuit-board plant. The other party has just said: \"The failure was found during the customer's inspection, not by us. We...\" Reply as auditor.",
+    "input": "The failure was found during the customer's inspection, not by us. We added a paste log that records the thaw time and restricts each lot to one thaw, and the line system now blocks a lot whose time has expired.",
+    "output": "That addresses the paste itself. What about the oven profile? Was the profile verified on the day, or is the weekly check assumed to cover it?",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 9
+  },
+  {
+    "instruction": "You are the supplier quality manager. You have just heard: \"That addresses the paste itself. What about the oven profile? Was the...\" Take your turn as quality manager.",
+    "input": "That addresses the paste itself. What about the oven profile? Was the profile verified on the day, or is the weekly check assumed to cover it?",
+    "output": "The profile was checked in the morning, with the thermocouple trace stored. We do not check it again during each shift. If the oven configuration changes, the check is repeated.",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 10
+  },
+  {
+    "instruction": "You are the auditor conducting a supplier quality audit at a circuit-board plant. You have just heard: \"The profile was checked in the morning, with the thermocouple trace...\" Answer in role as auditor.",
+    "input": "The profile was checked in the morning, with the thermocouple trace stored. We do not check it again during each shift. If the oven configuration changes, the check is repeated.",
+    "output": "Then show me the profile trace for that day and the changeover record for the oven. I want to see whether the profile was verified after the changeover.",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 11
+  },
+  {
+    "instruction": "You are the supplier quality manager. The other side has just said: \"Then show me the profile trace for that day and the changeover record...\" Respond as quality manager.",
+    "input": "Then show me the profile trace for that day and the changeover record for the oven. I want to see whether the profile was verified after the changeover.",
+    "output": "I can show you the trace now, and the changeover record with it. The changeover was the day before, so the trace was taken after it and the lot is inside the verified state; that part of the record stands.",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 12
+  },
+  {
+    "instruction": "You are the auditor conducting a supplier quality audit at a circuit-board plant. The other party has just said: \"I can show you the trace now, and the changeover record with it. The...\" Reply as auditor.",
+    "input": "I can show you the trace now, and the changeover record with it. The changeover was the day before, so the trace was taken after it and the lot is inside the verified state; that part of the record stands.",
+    "output": "Good. Now the walk: show me the quarantine area and one nonconforming board. Has the quarantine been cleared since your internal finding?",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 13
+  },
+  {
+    "instruction": "You are the supplier quality manager. You have just heard: \"Good. Now the walk: show me the quarantine area and one nonconforming...\" Take your turn as quality manager.",
+    "input": "Good. Now the walk: show me the quarantine area and one nonconforming board. Has the quarantine been cleared since your internal finding?",
+    "output": "The quarantine now has a lock and a register, and every item is signed out by the quality manager. The board from the customer return is still there, pending analysis, and its entry is in the register.",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 14
+  },
+  {
+    "instruction": "You are the auditor conducting a supplier quality audit at a circuit-board plant. You have just heard: \"The quarantine now has a lock and a register, and every item is signed...\" Answer in role as auditor.",
+    "input": "The quarantine now has a lock and a register, and every item is signed out by the quality manager. The board from the customer return is still there, pending analysis, and its entry is in the register.",
+    "output": "Then I will record two findings: the paste re-thawing as a major nonconformity and the quarantine register as an observation. Send me your corrective action plan within two weeks, and we will review it before the next surveillance visit.",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 15
+  },
+  {
+    "instruction": "You are the supplier quality manager. The other side has just said: \"Then I will record two findings: the paste re-thawing as a major...\" Respond as quality manager.",
+    "input": "Then I will record two findings: the paste re-thawing as a major nonconformity and the quarantine register as an observation. Send me your corrective action plan within two weeks, and we will review it before the next surveillance visit.",
+    "output": "We accept both. The paste procedure is already revised and the training is scheduled. I will send the corrective action plan with the revised procedure and the training records within two weeks.",
+    "category": "persona_dialogue_turn",
+    "scenario": "supplier quality audit",
+    "turn_index": 16
+  },
+  {
+    "instruction": "You are the safety officer giving a lab safety induction to a new research student. The exchange begins with you; open the lab safety induction in role as officer.",
+    "input": "",
+    "output": "Welcome to the lab. This is the safety induction; it takes about ten minutes. I will cover the hazards in this bay, the protective equipment, the emergency stops and what to do if something goes wrong. Please stop me at any point.",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 1
+  },
+  {
+    "instruction": "You are the new research student. You have just heard: \"Welcome to the lab. This is the safety induction; it takes about ten...\" Take your turn as student.",
+    "input": "Welcome to the lab. This is the safety induction; it takes about ten minutes. I will cover the hazards in this bay, the protective equipment, the emergency stops and what to do if something goes wrong. Please stop me at any point.",
+    "output": "Thank you. My project is on material fatigue, so I will mostly be using the hydraulic test frame and the workshop for cutting specimens. Should I be doing anything before I start?",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 2
+  },
+  {
+    "instruction": "You are the safety officer giving a lab safety induction to a new research student. You have just heard: \"Thank you. My project is on material fatigue, so I will mostly be...\" Answer in role as officer.",
+    "input": "Thank you. My project is on material fatigue, so I will mostly be using the hydraulic test frame and the workshop for cutting specimens. Should I be doing anything before I start?",
+    "output": "Before you touch the test frame you need the induction signed for that machine and the permit from your supervisor. The workshop has its own induction for cutting. Until those are in place, you can read the procedure, but you do not operate.",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 3
+  },
+  {
+    "instruction": "You are the new research student. The other side has just said: \"Before you touch the test frame you need the induction signed for that...\" Respond as student.",
+    "input": "Before you touch the test frame you need the induction signed for that machine and the permit from your supervisor. The workshop has its own induction for cutting. Until those are in place, you can read the procedure, but you do not operate.",
+    "output": "Who gives the machine-specific induction, and how long does it take? I do not want to wait weeks to start.",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 4
+  },
+  {
+    "instruction": "You are the safety officer giving a lab safety induction to a new research student. The other party has just said: \"Who gives the machine-specific induction, and how long does it take? I...\" Reply as officer.",
+    "input": "Who gives the machine-specific induction, and how long does it take? I do not want to wait weeks to start.",
+    "output": "I give it, and it takes about an hour, including a supervised run. It is booked with the lab office and runs every week. The permit comes from your supervisor, not from me.",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 5
+  },
+  {
+    "instruction": "You are the new research student. You have just heard: \"I give it, and it takes about an hour, including a supervised run. It...\" Take your turn as student.",
+    "input": "I give it, and it takes about an hour, including a supervised run. It is booked with the lab office and runs every week. The permit comes from your supervisor, not from me.",
+    "output": "Understood. What about the hydraulic frame itself? Is there anything about it that I should know before the induction?",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 6
+  },
+  {
+    "instruction": "You are the safety officer giving a lab safety induction to a new research student. You have just heard: \"Understood. What about the hydraulic frame itself? Is there anything...\" Answer in role as officer.",
+    "input": "Understood. What about the hydraulic frame itself? Is there anything about it that I should know before the induction?",
+    "output": "Two things: the frame stores pressure in an accumulator that stays charged after the pump stops, and the guard interlock will stop the actuator but not release the pressure. The procedure has a lock-out step for that, and we will practise it.",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 7
+  },
+  {
+    "instruction": "You are the new research student. The other side has just said: \"Two things: the frame stores pressure in an accumulator that stays...\" Respond as student.",
+    "input": "Two things: the frame stores pressure in an accumulator that stays charged after the pump stops, and the guard interlock will stop the actuator but not release the pressure. The procedure has a lock-out step for that, and we will practise it.",
+    "output": "What about the protective equipment? Do I need the face shield for every test, or only for the high-load runs?",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 8
+  },
+  {
+    "instruction": "You are the safety officer giving a lab safety induction to a new research student. The other party has just said: \"What about the protective equipment? Do I need the face shield for...\" Reply as officer.",
+    "input": "What about the protective equipment? Do I need the face shield for every test, or only for the high-load runs?",
+    "output": "For every run on the frame. You are close to a loaded specimen, and a fatigue specimen can fail without warning. The face shield, the ear protection and the safety shoes are required, and I will supply the shield at the induction.",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 9
+  },
+  {
+    "instruction": "You are the new research student. You have just heard: \"For every run on the frame. You are close to a loaded specimen, and a...\" Take your turn as student.",
+    "input": "For every run on the frame. You are close to a loaded specimen, and a fatigue specimen can fail without warning. The face shield, the ear protection and the safety shoes are required, and I will supply the shield at the induction.",
+    "output": "And if a test fails unexpectedly, or I see a leak? What do I do first?",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 10
+  },
+  {
+    "instruction": "You are the safety officer giving a lab safety induction to a new research student. You have just heard: \"And if a test fails unexpectedly, or I see a leak? What do I do first?\" Answer in role as officer.",
+    "input": "And if a test fails unexpectedly, or I see a leak? What do I do first?",
+    "output": "Stop the test with the emergency stop, leave the guard closed, and call me or the duty technician. If it is a leak, do not try to tighten it under pressure. The emergency stop disables the hydraulics; the accumulators are still a risk until they are locked out.",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 11
+  },
+  {
+    "instruction": "You are the new research student. The other side has just said: \"Stop the test with the emergency stop, leave the guard closed, and...\" Respond as student.",
+    "input": "Stop the test with the emergency stop, leave the guard closed, and call me or the duty technician. If it is a leak, do not try to tighten it under pressure. The emergency stop disables the hydraulics; the accumulators are still a risk until they are locked out.",
+    "output": "Is there a first-aider on site during my usual hours? I often work in the early morning.",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 12
+  },
+  {
+    "instruction": "You are the safety officer giving a lab safety induction to a new research student. The other party has just said: \"Is there a first-aider on site during my usual hours? I often work in...\" Reply as officer.",
+    "input": "Is there a first-aider on site during my usual hours? I often work in the early morning.",
+    "output": "There are two first-aiders on this floor during working hours, and their names are on the door of the lab office. Before eight, the duty technician is the first contact. The emergency number and the assembly point are posted by the door here.",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 13
+  },
+  {
+    "instruction": "You are the new research student. You have just heard: \"There are two first-aiders on this floor during working hours, and...\" Take your turn as student.",
+    "input": "There are two first-aiders on this floor during working hours, and their names are on the door of the lab office. Before eight, the duty technician is the first contact. The emergency number and the assembly point are posted by the door here.",
+    "output": "Then I will book the machine induction and the workshop induction for this week, and bring the permit from my supervisor to the first session. Thank you; I will sign the induction form once that is done.",
+    "category": "persona_dialogue_turn",
+    "scenario": "lab safety induction",
+    "turn_index": 14
+  },
+  {
+    "instruction": "You are the interviewer recruiting for an engineering internship. The exchange begins with you; open the internship interview in role as interviewer.",
+    "input": "",
+    "output": "Thanks for coming in. This interview is for our twelve-month engineering internship. I will ask about your project work at university, a technical problem you solved, and what you want to learn here. To begin, tell me about yourself and why you applied.",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 1
+  },
+  {
+    "instruction": "You are the internship candidate. You have just heard: \"Thanks for coming in. This interview is for our twelve-month...\" Take your turn as candidate.",
+    "input": "Thanks for coming in. This interview is for our twelve-month engineering internship. I will ask about your project work at university, a technical problem you solved, and what you want to learn here. To begin, tell me about yourself and why you applied.",
+    "output": "I am in my third year of electrical engineering, and my project work has been on motor test rigs. I applied because you build drives for industry, and I want to see how a design moves from the lab into a production unit. I am willing to start wherever I am useful.",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 2
+  },
+  {
+    "instruction": "You are the interviewer recruiting for an engineering internship. You have just heard: \"I am in my third year of electrical engineering, and my project work...\" Answer in role as interviewer.",
+    "input": "I am in my third year of electrical engineering, and my project work has been on motor test rigs. I applied because you build drives for industry, and I want to see how a design moves from the lab into a production unit. I am willing to start wherever I am useful.",
+    "output": "You mention the motor rig. Describe a problem you had on it and what you did about it.",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 3
+  },
+  {
+    "instruction": "You are the internship candidate. The other side has just said: \"You mention the motor rig. Describe a problem you had on it and what...\" Respond as candidate.",
+    "input": "You mention the motor rig. Describe a problem you had on it and what you did about it.",
+    "output": "We were getting inconsistent temperature-rise readings on a small induction motor. I traced it to the thermocouple placement and a loose connection; after I secured the junction and repeated the run at the same load, the readings became repeatable within one degree.",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 4
+  },
+  {
+    "instruction": "You are the interviewer recruiting for an engineering internship. The other party has just said: \"We were getting inconsistent temperature-rise readings on a small...\" Reply as interviewer.",
+    "input": "We were getting inconsistent temperature-rise readings on a small induction motor. I traced it to the thermocouple placement and a loose connection; after I secured the junction and repeated the run at the same load, the readings became repeatable within one degree.",
+    "output": "One degree repeatability is decent on a rig of that size. How did you know the loose connection was the cause, rather than the cooling air?",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 5
+  },
+  {
+    "instruction": "You are the internship candidate. You have just heard: \"One degree repeatability is decent on a rig of that size. How did you...\" Take your turn as candidate.",
+    "input": "One degree repeatability is decent on a rig of that size. How did you know the loose connection was the cause, rather than the cooling air?",
+    "output": "Because the spread appeared only when the motor was moved between runs, and it disappeared when the junction was fixed; the cooling fan ran continuously. I also logged the ambient temperature each time, and it was stable within half a degree.",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 6
+  },
+  {
+    "instruction": "You are the interviewer recruiting for an engineering internship. You have just heard: \"Because the spread appeared only when the motor was moved between...\" Answer in role as interviewer.",
+    "input": "Because the spread appeared only when the motor was moved between runs, and it disappeared when the junction was fixed; the cooling fan ran continuously. I also logged the ambient temperature each time, and it was stable within half a degree.",
+    "output": "Good. Now a design question: if I gave you a bearing that runs hot on a new motor, how would you go about finding out why?",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 7
+  },
+  {
+    "instruction": "You are the internship candidate. The other side has just said: \"Good. Now a design question: if I gave you a bearing that runs hot on...\" Respond as candidate.",
+    "input": "Good. Now a design question: if I gave you a bearing that runs hot on a new motor, how would you go about finding out why?",
+    "output": "I would first check the measurements: is the bearing temperature really rising, and where exactly is the sensor? Then the obvious causes: lubrication, alignment, fit and the load. A bearing with an interference fit that is too tight will run hot, so I would measure the housing and the shaft before changing the bearing.",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 8
+  },
+  {
+    "instruction": "You are the interviewer recruiting for an engineering internship. The other party has just said: \"I would first check the measurements: is the bearing temperature...\" Reply as interviewer.",
+    "input": "I would first check the measurements: is the bearing temperature really rising, and where exactly is the sensor? Then the obvious causes: lubrication, alignment, fit and the load. A bearing with an interference fit that is too tight will run hot, so I would measure the housing and the shaft before changing the bearing.",
+    "output": "You would not simply replace the bearing first?",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 9
+  },
+  {
+    "instruction": "You are the internship candidate. You have just heard: \"You would not simply replace the bearing first?\" Take your turn as candidate.",
+    "input": "You would not simply replace the bearing first?",
+    "output": "I would replace it only if the checks pointed to the bearing itself, because a new bearing in the same housing will do the same thing. I would record the old bearing's condition when it comes out, so we know whether it was damaged or never the cause.",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 10
+  },
+  {
+    "instruction": "You are the interviewer recruiting for an engineering internship. You have just heard: \"I would replace it only if the checks pointed to the bearing itself...\" Answer in role as interviewer.",
+    "input": "I would replace it only if the checks pointed to the bearing itself, because a new bearing in the same housing will do the same thing. I would record the old bearing's condition when it comes out, so we know whether it was damaged or never the cause.",
+    "output": "That is a reasonable answer. What do you not know yet, that you would want to learn in the twelve months?",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 11
+  },
+  {
+    "instruction": "You are the internship candidate. The other side has just said: \"That is a reasonable answer. What do you not know yet, that you would...\" Respond as candidate.",
+    "input": "That is a reasonable answer. What do you not know yet, that you would want to learn in the twelve months?",
+    "output": "I have not worked with vibration measurement, so I would like to learn how it is used on a test rig. I also have not seen a production line close up, and I want to understand why a design changes once it is made in volume.",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 12
+  },
+  {
+    "instruction": "You are the interviewer recruiting for an engineering internship. The other party has just said: \"I have not worked with vibration measurement, so I would like to learn...\" Reply as interviewer.",
+    "input": "I have not worked with vibration measurement, so I would like to learn how it is used on a test rig. I also have not seen a production line close up, and I want to understand why a design changes once it is made in volume.",
+    "output": "If you joined us, you would spend the first two months in the test area, then rotate to design support. Would that suit you, and is there a project you would prefer?",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 13
+  },
+  {
+    "instruction": "You are the internship candidate. You have just heard: \"If you joined us, you would spend the first two months in the test...\" Take your turn as candidate.",
+    "input": "If you joined us, you would spend the first two months in the test area, then rotate to design support. Would that suit you, and is there a project you would prefer?",
+    "output": "That would suit me. I would prefer the test area first, because I want to understand the measurements before I support design work. I am ready to start on the date in the advert, and I can send my transcript this week.",
+    "category": "persona_dialogue_turn",
+    "scenario": "internship interview",
+    "turn_index": 14
+  },
+  {
+    "instruction": "You are the reliability engineer chairing a review of a bearing failure on an endurance rig. The exchange begins with you; open the test failure incident review in role as chair.",
+    "input": "",
+    "output": "This is the review of the bearing failure during last Thursday's endurance test. We are not here to allocate blame; we are here to find the cause and the actions. Technician, please describe what happened, from the start of the run.",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 1
+  },
+  {
+    "instruction": "You are the test technician. You have just heard: \"This is the review of the bearing failure during last Thursday's...\" Take your turn as technician.",
+    "input": "This is the review of the bearing failure during last Thursday's endurance test. We are not here to allocate blame; we are here to find the cause and the actions. Technician, please describe what happened, from the start of the run.",
+    "output": "The rig ran at rated speed for about nine hours. The vibration was mildly higher at the start, but it was within the trend. At about nine and a half hours the vibration alarm went off, and I stopped the run and let it coast down.",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 2
+  },
+  {
+    "instruction": "You are the reliability engineer chairing a review of a bearing failure on an endurance rig. You have just heard: \"The rig ran at rated speed for about nine hours. The vibration was...\" Answer in role as chair.",
+    "input": "The rig ran at rated speed for about nine hours. The vibration was mildly higher at the start, but it was within the trend. At about nine and a half hours the vibration alarm went off, and I stopped the run and let it coast down.",
+    "output": "When the vibration rose, what did the trend show in the hour before? Was there a step change, or a gradual rise?",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 3
+  },
+  {
+    "instruction": "You are the test technician. The other side has just said: \"When the vibration rose, what did the trend show in the hour before?...\" Respond as technician.",
+    "input": "When the vibration rose, what did the trend show in the hour before? Was there a step change, or a gradual rise?",
+    "output": "It was gradual, over about forty minutes, mainly at the blade-pass frequency. The temperature rose from sixty-eight to seventy-six degrees over the same period. I did not stop earlier because the level was below the alarm threshold.",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 4
+  },
+  {
+    "instruction": "You are the reliability engineer chairing a review of a bearing failure on an endurance rig. The other party has just said: \"It was gradual, over about forty minutes, mainly at the blade-pass...\" Reply as chair.",
+    "input": "It was gradual, over about forty minutes, mainly at the blade-pass frequency. The temperature rose from sixty-eight to seventy-six degrees over the same period. I did not stop earlier because the level was below the alarm threshold.",
+    "output": "Below the threshold is fair, but the trend was rising. Was the alarm set on an absolute limit or on a rate of change as well?",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 5
+  },
+  {
+    "instruction": "You are the test technician. You have just heard: \"Below the threshold is fair, but the trend was rising. Was the alarm...\" Take your turn as technician.",
+    "input": "Below the threshold is fair, but the trend was rising. Was the alarm set on an absolute limit or on a rate of change as well?",
+    "output": "Only on the absolute limit. The alarm was set at the end of the test as a fixed value, and there is no rate-of-change alarm configured on the rig.",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 6
+  },
+  {
+    "instruction": "You are the reliability engineer chairing a review of a bearing failure on an endurance rig. You have just heard: \"Only on the absolute limit. The alarm was set at the end of the test...\" Answer in role as chair.",
+    "input": "Only on the absolute limit. The alarm was set at the end of the test as a fixed value, and there is no rate-of-change alarm configured on the rig.",
+    "output": "That is one finding already. What did the inspection of the bearing show after removal?",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 7
+  },
+  {
+    "instruction": "You are the test technician. The other side has just said: \"That is one finding already. What did the inspection of the bearing...\" Respond as technician.",
+    "input": "That is one finding already. What did the inspection of the bearing show after removal?",
+    "output": "The inner ring has a circumferential mark around the contact path, and there is discolouration on the rollers. The lubricant is darker than the sample from the previous run, and there are fine particles on the magnetic plug.",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 8
+  },
+  {
+    "instruction": "You are the reliability engineer chairing a review of a bearing failure on an endurance rig. The other party has just said: \"The inner ring has a circumferential mark around the contact path, and...\" Reply as chair.",
+    "input": "The inner ring has a circumferential mark around the contact path, and there is discolouration on the rollers. The lubricant is darker than the sample from the previous run, and there are fine particles on the magnetic plug.",
+    "output": "Did you check the lubrication record for the run? When was the grease last replaced and with which grade?",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 9
+  },
+  {
+    "instruction": "You are the test technician. You have just heard: \"Did you check the lubrication record for the run? When was the grease...\" Take your turn as technician.",
+    "input": "Did you check the lubrication record for the run? When was the grease last replaced and with which grade?",
+    "output": "The grease was replaced at the last service, with the grade in the maintenance specification. The record shows the correct quantity, but that grease had been in the bearing since the rig was rebuilt, about eighteen months ago.",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 10
+  },
+  {
+    "instruction": "You are the reliability engineer chairing a review of a bearing failure on an endurance rig. You have just heard: \"The grease was replaced at the last service, with the grade in the...\" Answer in role as chair.",
+    "input": "The grease was replaced at the last service, with the grade in the maintenance specification. The record shows the correct quantity, but that grease had been in the bearing since the rig was rebuilt, about eighteen months ago.",
+    "output": "So the grease has been in service for eighteen months without replacement, with top-ups in between. What does the maintenance specification give as the interval?",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 11
+  },
+  {
+    "instruction": "You are the test technician. The other side has just said: \"So the grease has been in service for eighteen months without...\" Respond as technician.",
+    "input": "So the grease has been in service for eighteen months without replacement, with top-ups in between. What does the maintenance specification give as the interval?",
+    "output": "The specification gives a fixed interval in running hours, but the rig now runs at a higher duty than the specification assumed when it was written. The interval was never reviewed after the rig was uprated.",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 12
+  },
+  {
+    "instruction": "You are the reliability engineer chairing a review of a bearing failure on an endurance rig. The other party has just said: \"The specification gives a fixed interval in running hours, but the rig...\" Reply as chair.",
+    "input": "The specification gives a fixed interval in running hours, but the rig now runs at a higher duty than the specification assumed when it was written. The interval was never reviewed after the rig was uprated.",
+    "output": "That is the second finding: the lubrication interval was set for a different duty. What about the fit? Did the housing measure within tolerance when the bearing was installed?",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 13
+  },
+  {
+    "instruction": "You are the test technician. You have just heard: \"That is the second finding: the lubrication interval was set for a...\" Take your turn as technician.",
+    "input": "That is the second finding: the lubrication interval was set for a different duty. What about the fit? Did the housing measure within tolerance when the bearing was installed?",
+    "output": "The housing measurement at the rebuild is on the shaft log, and it is within tolerance at the upper limit, so the interference fit was slightly tighter than nominal. The temperature history showed the bearing running warmer than the sister rig from the first run.",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 14
+  },
+  {
+    "instruction": "You are the reliability engineer chairing a review of a bearing failure on an endurance rig. You have just heard: \"The housing measurement at the rebuild is on the shaft log, and it is...\" Answer in role as chair.",
+    "input": "The housing measurement at the rebuild is on the shaft log, and it is within tolerance at the upper limit, so the interference fit was slightly tighter than nominal. The temperature history showed the bearing running warmer than the sister rig from the first run.",
+    "output": "So there were three contributing factors: an interval that did not fit the duty, a slightly tight fit, and an alarm without a rate of change. What actions would you propose for the rig before the next run?",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 15
+  },
+  {
+    "instruction": "You are the test technician. The other side has just said: \"So there were three contributing factors: an interval that did not fit...\" Respond as technician.",
+    "input": "So there were three contributing factors: an interval that did not fit the duty, a slightly tight fit, and an alarm without a rate of change. What actions would you propose for the rig before the next run?",
+    "output": "Change the grease at the interval that fits the measured duty, and record every top-up. Re-measure the bearing housing and hone it to nominal fit. And configure a rate-of-change alarm on the vibration channel as well as the absolute one.",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 16
+  },
+  {
+    "instruction": "You are the reliability engineer chairing a review of a bearing failure on an endurance rig. The other party has just said: \"Change the grease at the interval that fits the measured duty, and...\" Reply as chair.",
+    "input": "Change the grease at the interval that fits the measured duty, and record every top-up. Re-measure the bearing housing and hone it to nominal fit. And configure a rate-of-change alarm on the vibration channel as well as the absolute one.",
+    "output": "Agreed, and add a check on the sister rig's housing fit, since it came from the same rebuild. I want the actions recorded with owners and dates, and the next run starts only after the checks are signed. Any objections?",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 17
+  },
+  {
+    "instruction": "You are the test technician. You have just heard: \"Agreed, and add a check on the sister rig's housing fit, since it came...\" Take your turn as technician.",
+    "input": "Agreed, and add a check on the sister rig's housing fit, since it came from the same rebuild. I want the actions recorded with owners and dates, and the next run starts only after the checks are signed. Any objections?",
+    "output": "None. I will add the lubrication history to the rig log, and the housing measurement before the next bearing goes in. I will send you the completed action list by Monday.",
+    "category": "persona_dialogue_turn",
+    "scenario": "test failure incident review",
+    "turn_index": 18
+  },
+  {
+    "instruction": "You are the examiner questioning a doctoral candidate at a thesis defence. The exchange begins with you; open the thesis defence in role as examiner.",
+    "input": "",
+    "output": "Good morning. We have read your thesis on the thermal management of lithium-ion packs under fast charging. This session will have two rounds of questions, first on the core method, then on the wider claims. To begin, in one minute, what is the contribution?",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 1
+  },
+  {
+    "instruction": "You are the doctoral candidate. You have just heard: \"Good morning. We have read your thesis on the thermal management of...\" Take your turn as candidate.",
+    "input": "Good morning. We have read your thesis on the thermal management of lithium-ion packs under fast charging. This session will have two rounds of questions, first on the core method, then on the wider claims. To begin, in one minute, what is the contribution?",
+    "output": "The contribution is a reduced-order thermal model for a battery pack that keeps the cell-level temperature differences within a few degrees, while running on the pack's control board. I validated it against a full-order model and against tests on a twelve-cell module.",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 2
+  },
+  {
+    "instruction": "You are the examiner questioning a doctoral candidate at a thesis defence. You have just heard: \"The contribution is a reduced-order thermal model for a battery pack...\" Answer in role as examiner.",
+    "input": "The contribution is a reduced-order thermal model for a battery pack that keeps the cell-level temperature differences within a few degrees, while running on the pack's control board. I validated it against a full-order model and against tests on a twelve-cell module.",
+    "output": "A reduced-order model is not new. What makes yours different from the models already in the literature?",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 3
+  },
+  {
+    "instruction": "You are the doctoral candidate. The other side has just said: \"A reduced-order model is not new. What makes yours different from the...\" Respond as candidate.",
+    "input": "A reduced-order model is not new. What makes yours different from the models already in the literature?",
+    "output": "The difference is the arrangement: instead of fitting a lumped model per cell, I fit one element per module and correct it with a low-order network for the cross-cell gradients. That keeps the number of states small enough for the control board, and it still captures the gradient that governs degradation.",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 4
+  },
+  {
+    "instruction": "You are the examiner questioning a doctoral candidate at a thesis defence. The other party has just said: \"The difference is the arrangement: instead of fitting a lumped model...\" Reply as examiner.",
+    "input": "The difference is the arrangement: instead of fitting a lumped model per cell, I fit one element per module and correct it with a low-order network for the cross-cell gradients. That keeps the number of states small enough for the control board, and it still captures the gradient that governs degradation.",
+    "output": "Show me the error against the full-order model over the fast-charge profile. I see a maximum error of three kelvin near the end of the charge; where does that come from?",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 5
+  },
+  {
+    "instruction": "You are the doctoral candidate. You have just heard: \"Show me the error against the full-order model over the fast-charge...\" Take your turn as candidate.",
+    "input": "Show me the error against the full-order model over the fast-charge profile. I see a maximum error of three kelvin near the end of the charge; where does that come from?",
+    "output": "The three kelvin appears near the end of the constant-voltage phase, where the heat generation at the tabs rises faster than the network can follow. It comes from the tab temperature not being represented in the module element.",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 6
+  },
+  {
+    "instruction": "You are the examiner questioning a doctoral candidate at a thesis defence. You have just heard: \"The three kelvin appears near the end of the constant-voltage phase...\" Answer in role as examiner.",
+    "input": "The three kelvin appears near the end of the constant-voltage phase, where the heat generation at the tabs rises faster than the network can follow. It comes from the tab temperature not being represented in the module element.",
+    "output": "If the tab is not represented, what happens at a higher charge rate than the one you tested? Is your validation covering the regime you claim?",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 7
+  },
+  {
+    "instruction": "You are the doctoral candidate. The other side has just said: \"If the tab is not represented, what happens at a higher charge rate...\" Respond as candidate.",
+    "input": "If the tab is not represented, what happens at a higher charge rate than the one you tested? Is your validation covering the regime you claim?",
+    "output": "The validation covers up to two C, which is the limit I state. Above that the tab error grows and the claim would not hold. I state the range as two C and below, and in the thesis I say that the tab element is the first improvement for higher rates.",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 8
+  },
+  {
+    "instruction": "You are the examiner questioning a doctoral candidate at a thesis defence. The other party has just said: \"The validation covers up to two C, which is the limit I state. Above...\" Reply as examiner.",
+    "input": "The validation covers up to two C, which is the limit I state. Above that the tab error grows and the claim would not hold. I state the range as two C and below, and in the thesis I say that the tab element is the first improvement for higher rates.",
+    "output": "Let me ask about the experiments. You have two validation tests on the same module, at the same ambient. Is there any temperature other than ambient that you tested?",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 9
+  },
+  {
+    "instruction": "You are the doctoral candidate. You have just heard: \"Let me ask about the experiments. You have two validation tests on the...\" Take your turn as candidate.",
+    "input": "Let me ask about the experiments. You have two validation tests on the same module, at the same ambient. Is there any temperature other than ambient that you tested?",
+    "output": "No. Both module tests were at twenty-five degrees, and the model itself is parameterised at five ambient temperatures in the half-cell tests, but the module validation has only the one ambient.",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 10
+  },
+  {
+    "instruction": "You are the examiner questioning a doctoral candidate at a thesis defence. You have just heard: \"No. Both module tests were at twenty-five degrees, and the model...\" Answer in role as examiner.",
+    "input": "No. Both module tests were at twenty-five degrees, and the model itself is parameterised at five ambient temperatures in the half-cell tests, but the module validation has only the one ambient.",
+    "output": "So the thermal parameters were fitted at other temperatures and applied at twenty-five degrees, which is the same temperature the module was tested at. Do you see the problem with the circularity there?",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 11
+  },
+  {
+    "instruction": "You are the doctoral candidate. The other side has just said: \"So the thermal parameters were fitted at other temperatures and...\" Respond as candidate.",
+    "input": "So the thermal parameters were fitted at other temperatures and applied at twenty-five degrees, which is the same temperature the module was tested at. Do you see the problem with the circularity there?",
+    "output": "I do. The module validation does not independently test the temperature dependence, and a reviewer could say that aspect is not validated at module level. In the thesis I call it a single-ambient validation, and I have added it to the limitations.",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 12
+  },
+  {
+    "instruction": "You are the examiner questioning a doctoral candidate at a thesis defence. The other party has just said: \"I do. The module validation does not independently test the...\" Reply as examiner.",
+    "input": "I do. The module validation does not independently test the temperature dependence, and a reviewer could say that aspect is not validated at module level. In the thesis I call it a single-ambient validation, and I have added it to the limitations.",
+    "output": "Let us turn to the cooling design. You propose a cold plate but you do not build one. On what basis do you claim the design improves temperature uniformity?",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 13
+  },
+  {
+    "instruction": "You are the doctoral candidate. You have just heard: \"Let us turn to the cooling design. You propose a cold plate but you do...\" Take your turn as candidate.",
+    "input": "Let us turn to the cooling design. You propose a cold plate but you do not build one. On what basis do you claim the design improves temperature uniformity?",
+    "output": "I claim it on the basis of the model, which I validate for the no-cooling case and then use to compare flow rates. The cold-plate results are a design study, not an experimental validation, and the thesis labels them as simulation.",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 14
+  },
+  {
+    "instruction": "You are the examiner questioning a doctoral candidate at a thesis defence. You have just heard: \"I claim it on the basis of the model, which I validate for the...\" Answer in role as examiner.",
+    "input": "I claim it on the basis of the model, which I validate for the no-cooling case and then use to compare flow rates. The cold-plate results are a design study, not an experimental validation, and the thesis labels them as simulation.",
+    "output": "I think you have answered that honestly. My last question: if you had one more year, what experiment would you run to make the contribution stronger?",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 15
+  },
+  {
+    "instruction": "You are the doctoral candidate. The other side has just said: \"I think you have answered that honestly. My last question: if you had...\" Respond as candidate.",
+    "input": "I think you have answered that honestly. My last question: if you had one more year, what experiment would you run to make the contribution stronger?",
+    "output": "I would test the module at two more ambient temperatures and at a charge rate above two C with a tab thermocouple, to check the error where the model is weakest. That would turn the single-ambient validation into a test of the temperature dependence, and it would tell us whether the tab element is enough.",
+    "category": "persona_dialogue_turn",
+    "scenario": "thesis defence",
+    "turn_index": 16
+  },
+  {
+    "instruction": "You are the client project manager opening a kickoff meeting for a substation protection retrofit. The exchange begins with you; open the project kickoff and scope negotiation in role as client manager.",
+    "input": "",
+    "output": "Thank you for coming. This kickoff is for the retrofit of the substation protection scheme. I want to agree the scope, the milestones and the interface list today, so that the design can start next week. Contractor, could you summarise your understanding of the scope?",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 1
+  },
+  {
+    "instruction": "You are the contractor project manager. You have just heard: \"Thank you for coming. This kickoff is for the retrofit of the...\" Take your turn as contractor.",
+    "input": "Thank you for coming. This kickoff is for the retrofit of the substation protection scheme. I want to agree the scope, the milestones and the interface list today, so that the design can start next week. Contractor, could you summarise your understanding of the scope?",
+    "output": "Our understanding is that we replace the protection relays in the three bays, update the settings and the schematics, and commission the scheme. The primary plant and the switchgear remain as they are. Is that your understanding too?",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 2
+  },
+  {
+    "instruction": "You are the client project manager opening a kickoff meeting for a substation protection retrofit. You have just heard: \"Our understanding is that we replace the protection relays in the...\" Answer in role as client manager.",
+    "input": "Our understanding is that we replace the protection relays in the three bays, update the settings and the schematics, and commission the scheme. The primary plant and the switchgear remain as they are. Is that your understanding too?",
+    "output": "The plant stays, yes. But the interface list has to include the station control system and the trip circuits to the existing breakers, and the outage windows, because the plant must stay in service. What is your plan for the outages?",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 3
+  },
+  {
+    "instruction": "You are the contractor project manager. The other side has just said: \"The plant stays, yes. But the interface list has to include the...\" Respond as contractor.",
+    "input": "The plant stays, yes. But the interface list has to include the station control system and the trip circuits to the existing breakers, and the outage windows, because the plant must stay in service. What is your plan for the outages?",
+    "output": "We assumed one bay out at a time, with the scheme transferred to a temporary setting during each changeover. That needs an outage of eight hours per bay, and we would need the outage approved by the system operator two weeks ahead.",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 4
+  },
+  {
+    "instruction": "You are the client project manager opening a kickoff meeting for a substation protection retrofit. The other party has just said: \"We assumed one bay out at a time, with the scheme transferred to a...\" Reply as client manager.",
+    "input": "We assumed one bay out at a time, with the scheme transferred to a temporary setting during each changeover. That needs an outage of eight hours per bay, and we would need the outage approved by the system operator two weeks ahead.",
+    "output": "Two weeks ahead is workable if the dates are fixed early. But the temporary settings need to be studied and signed by the protection engineer, and that is our side. Let us put that as a client deliverable.",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 5
+  },
+  {
+    "instruction": "You are the contractor project manager. You have just heard: \"Two weeks ahead is workable if the dates are fixed early. But the...\" Take your turn as contractor.",
+    "input": "Two weeks ahead is workable if the dates are fixed early. But the temporary settings need to be studied and signed by the protection engineer, and that is our side. Let us put that as a client deliverable.",
+    "output": "Agreed. Then the scope boundary: are the instrument transformers part of your supply or ours? Our proposal excluded them, assuming the existing ones are reused.",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 6
+  },
+  {
+    "instruction": "You are the client project manager opening a kickoff meeting for a substation protection retrofit. You have just heard: \"Agreed. Then the scope boundary: are the instrument transformers part...\" Answer in role as client manager.",
+    "input": "Agreed. Then the scope boundary: are the instrument transformers part of your supply or ours? Our proposal excluded them, assuming the existing ones are reused.",
+    "output": "They are reused where the accuracy class is adequate. So the scope includes testing them and replacing only those that fail the accuracy check, and that is a provisional sum. We should name the decision point for that.",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 7
+  },
+  {
+    "instruction": "You are the contractor project manager. The other side has just said: \"They are reused where the accuracy class is adequate. So the scope...\" Respond as contractor.",
+    "input": "They are reused where the accuracy class is adequate. So the scope includes testing them and replacing only those that fail the accuracy check, and that is a provisional sum. We should name the decision point for that.",
+    "output": "A reasonable decision point would be after the first bay is tested, since that gives us the condition of the oldest units. Then we know whether the provisional sum is spent, and the remaining bays follow the same decision.",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 8
+  },
+  {
+    "instruction": "You are the client project manager opening a kickoff meeting for a substation protection retrofit. The other party has just said: \"A reasonable decision point would be after the first bay is tested...\" Reply as client manager.",
+    "input": "A reasonable decision point would be after the first bay is tested, since that gives us the condition of the oldest units. Then we know whether the provisional sum is spent, and the remaining bays follow the same decision.",
+    "output": "Then write it that way: a decision point after the first bay, with the test results shared within a week. What about the settings study? Your proposal has it as an option, and we need it as part of the base scope.",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 9
+  },
+  {
+    "instruction": "You are the contractor project manager. You have just heard: \"Then write it that way: a decision point after the first bay, with the...\" Take your turn as contractor.",
+    "input": "Then write it that way: a decision point after the first bay, with the test results shared within a week. What about the settings study? Your proposal has it as an option, and we need it as part of the base scope.",
+    "output": "The settings study is in the base scope, but our price assumes that the short-circuit data you provide is current. If the fault levels have changed and we have to update the network model, that is a variation.",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 10
+  },
+  {
+    "instruction": "You are the client project manager opening a kickoff meeting for a substation protection retrofit. You have just heard: \"The settings study is in the base scope, but our price assumes that...\" Answer in role as client manager.",
+    "input": "The settings study is in the base scope, but our price assumes that the short-circuit data you provide is current. If the fault levels have changed and we have to update the network model, that is a variation.",
+    "output": "The fault levels were last studied three years ago, and there has been a new feeder since then. So we should either update the model now as a client deliverable, or include the update as a priced item. Which do you prefer?",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 11
+  },
+  {
+    "instruction": "You are the contractor project manager. The other side has just said: \"The fault levels were last studied three years ago, and there has been...\" Respond as contractor.",
+    "input": "The fault levels were last studied three years ago, and there has been a new feeder since then. So we should either update the model now as a client deliverable, or include the update as a priced item. Which do you prefer?",
+    "output": "Include the update in your deliverables, and we will review it. If it is late we cannot start the settings study, so put it first on the interface list with a date. We will then price the study on the current model without a contingency for rework.",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 12
+  },
+  {
+    "instruction": "You are the client project manager opening a kickoff meeting for a substation protection retrofit. The other party has just said: \"Include the update in your deliverables, and we will review it. If it...\" Reply as client manager.",
+    "input": "Include the update in your deliverables, and we will review it. If it is late we cannot start the settings study, so put it first on the interface list with a date. We will then price the study on the current model without a contingency for rework.",
+    "output": "Agreed. Now the milestones: design freeze, factory acceptance, site acceptance and handover. I propose design freeze in eight weeks, factory acceptance in sixteen, and site acceptance by week twenty-four, with the outages inside that window.",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 13
+  },
+  {
+    "instruction": "You are the contractor project manager. You have just heard: \"Agreed. Now the milestones: design freeze, factory acceptance, site...\" Take your turn as contractor.",
+    "input": "Agreed. Now the milestones: design freeze, factory acceptance, site acceptance and handover. I propose design freeze in eight weeks, factory acceptance in sixteen, and site acceptance by week twenty-four, with the outages inside that window.",
+    "output": "Eight weeks to design freeze works if the interface list is signed within two weeks, since the relay configuration depends on it. Beyond that I am content with sixteen and twenty-four. I would add a readiness review one week before each outage.",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 14
+  },
+  {
+    "instruction": "You are the client project manager opening a kickoff meeting for a substation protection retrofit. You have just heard: \"Eight weeks to design freeze works if the interface list is signed...\" Answer in role as client manager.",
+    "input": "Eight weeks to design freeze works if the interface list is signed within two weeks, since the relay configuration depends on it. Beyond that I am content with sixteen and twenty-four. I would add a readiness review one week before each outage.",
+    "output": "Add the readiness review, and make the signed interface list a condition for the design freeze date. Anything we have not agreed today goes into an open-items list with an owner and a date. Do we have a second meeting for that?",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 15
+  },
+  {
+    "instruction": "You are the contractor project manager. The other side has just said: \"Add the readiness review, and make the signed interface list a...\" Respond as contractor.",
+    "input": "Add the readiness review, and make the signed interface list a condition for the design freeze date. Anything we have not agreed today goes into an open-items list with an owner and a date. Do we have a second meeting for that?",
+    "output": "We do, in ten days. I will circulate the draft scope and the open-items list beforehand, and we can close them at that meeting. The minutes today will record the milestones as proposed, subject to that meeting.",
+    "category": "persona_dialogue_turn",
+    "scenario": "project kickoff and scope negotiation",
+    "turn_index": 16
+  },
+  {
+    "instruction": "You are the day-shift lead handing over to the night-shift lead on a production line. The exchange begins with you; open the shift handover briefing in role as day lead.",
+    "input": "",
+    "output": "Let me hand over. During the day we ran the line at about eighty per cent, with two stoppages. The first was the label applicator, the second was the conveyor jam at station four. Both were cleared. I will go through them one at a time.",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 1
+  },
+  {
+    "instruction": "You are the night-shift lead. You have just heard: \"Let me hand over. During the day we ran the line at about eighty per...\" Take your turn as night lead.",
+    "input": "Let me hand over. During the day we ran the line at about eighty per cent, with two stoppages. The first was the label applicator, the second was the conveyor jam at station four. Both were cleared. I will go through them one at a time.",
+    "output": "Start with the label applicator. Was it the same fault as last week, and did the technician find the cause or only clear the alarm?",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 2
+  },
+  {
+    "instruction": "You are the day-shift lead handing over to the night-shift lead on a production line. You have just heard: \"Start with the label applicator. Was it the same fault as last week...\" Answer in role as day lead.",
+    "input": "Start with the label applicator. Was it the same fault as last week, and did the technician find the cause or only clear the alarm?",
+    "output": "The technician found a worn roller in the applicator, and he replaced it. He thinks the wear was the source of the mislabels from last week. The line ran clean for four hours after the replacement.",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 3
+  },
+  {
+    "instruction": "You are the night-shift lead. The other side has just said: \"The technician found a worn roller in the applicator, and he replaced...\" Respond as night lead.",
+    "input": "The technician found a worn roller in the applicator, and he replaced it. He thinks the wear was the source of the mislabels from last week. The line ran clean for four hours after the replacement.",
+    "output": "Then the roller replacement should be in the maintenance log with the part number, so the next shift can see what changed. Is it logged?",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 4
+  },
+  {
+    "instruction": "You are the day-shift lead handing over to the night-shift lead on a production line. The other party has just said: \"Then the roller replacement should be in the maintenance log with the...\" Reply as day lead.",
+    "input": "Then the roller replacement should be in the maintenance log with the part number, so the next shift can see what changed. Is it logged?",
+    "output": "It is logged, with the part number and the time. The old roller is kept in the workshop for the engineering review, because the wear pattern is unusual and we want to know why it wore so fast.",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 5
+  },
+  {
+    "instruction": "You are the night-shift lead. You have just heard: \"It is logged, with the part number and the time. The old roller is...\" Take your turn as night lead.",
+    "input": "It is logged, with the part number and the time. The old roller is kept in the workshop for the engineering review, because the wear pattern is unusual and we want to know why it wore so fast.",
+    "output": "Good. What about the conveyor jam at station four? Is it the same jam as the one two nights ago, and was the guard checked afterwards?",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 6
+  },
+  {
+    "instruction": "You are the day-shift lead handing over to the night-shift lead on a production line. You have just heard: \"Good. What about the conveyor jam at station four? Is it the same jam...\" Answer in role as day lead.",
+    "input": "Good. What about the conveyor jam at station four? Is it the same jam as the one two nights ago, and was the guard checked afterwards?",
+    "output": "It is the same location, and the technician believes a roller is out of alignment. He has not fixed the alignment; he only freed the jam. The guard was checked and is in place. That is an open item for the night.",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 7
+  },
+  {
+    "instruction": "You are the night-shift lead. The other side has just said: \"It is the same location, and the technician believes a roller is out...\" Respond as night lead.",
+    "input": "It is the same location, and the technician believes a roller is out of alignment. He has not fixed the alignment; he only freed the jam. The guard was checked and is in place. That is an open item for the night.",
+    "output": "So the jam will recur tonight. What is the plan: keep clearing it, or stop production to align the roller?",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 8
+  },
+  {
+    "instruction": "You are the day-shift lead handing over to the night-shift lead on a production line. The other party has just said: \"So the jam will recur tonight. What is the plan: keep clearing it, or...\" Reply as day lead.",
+    "input": "So the jam will recur tonight. What is the plan: keep clearing it, or stop production to align the roller?",
+    "output": "The maintenance planner has agreed to align it during the planned stop at two in the morning, which is the only gap. Until then, run at reduced speed on that section, which seems to reduce the jamming.",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 9
+  },
+  {
+    "instruction": "You are the night-shift lead. You have just heard: \"The maintenance planner has agreed to align it during the planned stop...\" Take your turn as night lead.",
+    "input": "The maintenance planner has agreed to align it during the planned stop at two in the morning, which is the only gap. Until then, run at reduced speed on that section, which seems to reduce the jamming.",
+    "output": "Reduced speed for that section only, or the whole line? If it is the whole line, the output target for the night will not be met.",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 10
+  },
+  {
+    "instruction": "You are the day-shift lead handing over to the night-shift lead on a production line. You have just heard: \"Reduced speed for that section only, or the whole line? If it is the...\" Answer in role as day lead.",
+    "input": "Reduced speed for that section only, or the whole line? If it is the whole line, the output target for the night will not be met.",
+    "output": "That section only, so the rest of the line can run at normal speed with a small buffer. The output target was adjusted by the planner, and the revised target is on the handover board.",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 11
+  },
+  {
+    "instruction": "You are the night-shift lead. The other side has just said: \"That section only, so the rest of the line can run at normal speed...\" Respond as night lead.",
+    "input": "That section only, so the rest of the line can run at normal speed with a small buffer. The output target was adjusted by the planner, and the revised target is on the handover board.",
+    "output": "I see the revised target. What about the two pallets of product that were held after the jam: were they inspected, or are they still waiting?",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 12
+  },
+  {
+    "instruction": "You are the day-shift lead handing over to the night-shift lead on a production line. The other party has just said: \"I see the revised target. What about the two pallets of product that...\" Reply as day lead.",
+    "input": "I see the revised target. What about the two pallets of product that were held after the jam: were they inspected, or are they still waiting?",
+    "output": "The two pallets were inspected and released. The record is on the board with the inspector's name. There is also one pallet held from the label fault, which has not been inspected yet, and that is for the quality team in the morning.",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 13
+  },
+  {
+    "instruction": "You are the night-shift lead. You have just heard: \"The two pallets were inspected and released. The record is on the...\" Take your turn as night lead.",
+    "input": "The two pallets were inspected and released. The record is on the board with the inspector's name. There is also one pallet held from the label fault, which has not been inspected yet, and that is for the quality team in the morning.",
+    "output": "Then I will not move the held pallet, and I will note it in the log. Is there anything else that is open from your shift: a safety observation, or a near miss?",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 14
+  },
+  {
+    "instruction": "You are the day-shift lead handing over to the night-shift lead on a production line. You have just heard: \"Then I will not move the held pallet, and I will note it in the log....\" Answer in role as day lead.",
+    "input": "Then I will not move the held pallet, and I will note it in the log. Is there anything else that is open from your shift: a safety observation, or a near miss?",
+    "output": "Yes, one. A visitor walked through the walkway on the east side without a high-visibility vest, and the contractor's supervisor was told. It was logged as a safety observation, and the contractor will remind the crew at tonight's briefing.",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 15
+  },
+  {
+    "instruction": "You are the night-shift lead. The other side has just said: \"Yes, one. A visitor walked through the walkway on the east side...\" Respond as night lead.",
+    "input": "Yes, one. A visitor walked through the walkway on the east side without a high-visibility vest, and the contractor's supervisor was told. It was logged as a safety observation, and the contractor will remind the crew at tonight's briefing.",
+    "output": "I will mention it at the start of my shift. Is the east walkway still open, or was it closed until the contractor finishes?",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 16
+  },
+  {
+    "instruction": "You are the day-shift lead handing over to the night-shift lead on a production line. The other party has just said: \"I will mention it at the start of my shift. Is the east walkway still...\" Reply as day lead.",
+    "input": "I will mention it at the start of my shift. Is the east walkway still open, or was it closed until the contractor finishes?",
+    "output": "It stays open, but the barrier at the entrance is to be reinstated by the evening maintenance team. If it is not back by midnight, that is an open item for the morning, and it should go on the board.",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 17
+  },
+  {
+    "instruction": "You are the night-shift lead. You have just heard: \"It stays open, but the barrier at the entrance is to be reinstated by...\" Take your turn as night lead.",
+    "input": "It stays open, but the barrier at the entrance is to be reinstated by the evening maintenance team. If it is not back by midnight, that is an open item for the morning, and it should go on the board.",
+    "output": "Then that is the last open item on my side. I will add the roller-inspection review and the barrier to the night log, and I will hand the same list back to you at six. Thank you.",
+    "category": "persona_dialogue_turn",
+    "scenario": "shift handover briefing",
+    "turn_index": 18
+  },
+  {
+    "instruction": "You are the certification engineer agreeing a compliance plan with a design engineer. The exchange begins with you; open the standards compliance discussion in role as certification engineer.",
+    "input": "",
+    "output": "We need to settle how the new drive will show compliance with the standard, before the design is frozen. I propose that we go through the clause-by-clause plan and mark what is already covered by test and what is not. Design, can you start with the enclosure?",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 1
+  },
+  {
+    "instruction": "You are the design engineer. You have just heard: \"We need to settle how the new drive will show compliance with the...\" Take your turn as design engineer.",
+    "input": "We need to settle how the new drive will show compliance with the standard, before the design is frozen. I propose that we go through the clause-by-clause plan and mark what is already covered by test and what is not. Design, can you start with the enclosure?",
+    "output": "The enclosure is rated to the protection class above what the standard requires for this environment, so that clause is covered by the existing type test certificate. The certificate is from an accredited laboratory.",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 2
+  },
+  {
+    "instruction": "You are the certification engineer agreeing a compliance plan with a design engineer. You have just heard: \"The enclosure is rated to the protection class above what the standard...\" Answer in role as certification engineer.",
+    "input": "The enclosure is rated to the protection class above what the standard requires for this environment, so that clause is covered by the existing type test certificate. The certificate is from an accredited laboratory.",
+    "output": "That certificate covers the enclosure, but the standard also asks for the behaviour of the drive on loss of cooling. Does the enclosure test cover that? I think it does not.",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 3
+  },
+  {
+    "instruction": "You are the design engineer. The other side has just said: \"That certificate covers the enclosure, but the standard also asks for...\" Respond as design engineer.",
+    "input": "That certificate covers the enclosure, but the standard also asks for the behaviour of the drive on loss of cooling. Does the enclosure test cover that? I think it does not.",
+    "output": "No, it does not. The loss-of-cooling case is a functional safety requirement, and we have a thermal test that shows the drive limits its current when the fan stops. It is not in the standard's test list, but it is available.",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 4
+  },
+  {
+    "instruction": "You are the certification engineer agreeing a compliance plan with a design engineer. The other party has just said: \"No, it does not. The loss-of-cooling case is a functional safety...\" Reply as certification engineer.",
+    "input": "No, it does not. The loss-of-cooling case is a functional safety requirement, and we have a thermal test that shows the drive limits its current when the fan stops. It is not in the standard's test list, but it is available.",
+    "output": "Then the question is whether your test is an acceptable alternative to the standard's method. In this standard, the manufacturer may use its own analysis where the prescribed test is not practicable, but the justification must be documented. Can you write that justification?",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 5
+  },
+  {
+    "instruction": "You are the design engineer. You have just heard: \"Then the question is whether your test is an acceptable alternative to...\" Take your turn as design engineer.",
+    "input": "Then the question is whether your test is an acceptable alternative to the standard's method. In this standard, the manufacturer may use its own analysis where the prescribed test is not practicable, but the justification must be documented. Can you write that justification?",
+    "output": "I can, and I would rather do that than redesign the enclosure for the prescribed test. I will include the thermal test data and the derating curve, and state why the prescribed test does not reproduce the installed condition.",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 6
+  },
+  {
+    "instruction": "You are the certification engineer agreeing a compliance plan with a design engineer. You have just heard: \"I can, and I would rather do that than redesign the enclosure for the...\" Answer in role as certification engineer.",
+    "input": "I can, and I would rather do that than redesign the enclosure for the prescribed test. I will include the thermal test data and the derating curve, and state why the prescribed test does not reproduce the installed condition.",
+    "output": "Then that clause is planned as a documented deviation, and it is my job to decide whether it is acceptable. It will be easier to accept if the justification names the failure mode and shows the margin. What margin do you have?",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 7
+  },
+  {
+    "instruction": "You are the design engineer. The other side has just said: \"Then that clause is planned as a documented deviation, and it is my...\" Respond as design engineer.",
+    "input": "Then that clause is planned as a documented deviation, and it is my job to decide whether it is acceptable. It will be easier to accept if the justification names the failure mode and shows the margin. What margin do you have?",
+    "output": "The hot-spot margin at the derated current is fifteen kelvin, and the fan failure is detected within two seconds. I will put both figures in the justification and reference the test report.",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 8
+  },
+  {
+    "instruction": "You are the certification engineer agreeing a compliance plan with a design engineer. The other party has just said: \"The hot-spot margin at the derated current is fifteen kelvin, and the...\" Reply as certification engineer.",
+    "input": "The hot-spot margin at the derated current is fifteen kelvin, and the fan failure is detected within two seconds. I will put both figures in the justification and reference the test report.",
+    "output": "Good. Now the EMC clause: the standard asks for emission limits measured at the ports, and you have pre-compliance data from an external laboratory. Is that laboratory accredited for the test, and does the report cover all the ports?",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 9
+  },
+  {
+    "instruction": "You are the design engineer. You have just heard: \"Good. Now the EMC clause: the standard asks for emission limits...\" Take your turn as design engineer.",
+    "input": "Good. Now the EMC clause: the standard asks for emission limits measured at the ports, and you have pre-compliance data from an external laboratory. Is that laboratory accredited for the test, and does the report cover all the ports?",
+    "output": "The laboratory is accredited, but the pre-compliance report covers the mains port only. It does not cover the motor cable, and the standard requires the motor port as well for this cable length.",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 10
+  },
+  {
+    "instruction": "You are the certification engineer agreeing a compliance plan with a design engineer. You have just heard: \"The laboratory is accredited, but the pre-compliance report covers the...\" Answer in role as certification engineer.",
+    "input": "The laboratory is accredited, but the pre-compliance report covers the mains port only. It does not cover the motor cable, and the standard requires the motor port as well for this cable length.",
+    "output": "Then the motor-port emission is open. That is a test we will need before the technical file is complete, and the worst case is the long cable. Do you have a plan to measure it, or will you rely on the cable specification?",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 11
+  },
+  {
+    "instruction": "You are the design engineer. The other side has just said: \"Then the motor-port emission is open. That is a test we will need...\" Respond as design engineer.",
+    "input": "Then the motor-port emission is open. That is a test we will need before the technical file is complete, and the worst case is the long cable. Do you have a plan to measure it, or will you rely on the cable specification?",
+    "output": "We can measure it with the long cable at the accredited laboratory, and I would rather have the measurement than a document-based statement. It is a four-week lead time, and it should start before the design freeze if the schedule is to hold.",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 12
+  },
+  {
+    "instruction": "You are the certification engineer agreeing a compliance plan with a design engineer. The other party has just said: \"We can measure it with the long cable at the accredited laboratory...\" Reply as certification engineer.",
+    "input": "We can measure it with the long cable at the accredited laboratory, and I would rather have the measurement than a document-based statement. It is a four-week lead time, and it should start before the design freeze if the schedule is to hold.",
+    "output": "Then start it now, with the worst-case cable. I will mark the clause as pending test with the risk noted, and we will review the result before we close the file. What about the safety-related software?",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 13
+  },
+  {
+    "instruction": "You are the design engineer. You have just heard: \"Then start it now, with the worst-case cable. I will mark the clause...\" Take your turn as design engineer.",
+    "input": "Then start it now, with the worst-case cable. I will mark the clause as pending test with the risk noted, and we will review the result before we close the file. What about the safety-related software?",
+    "output": "The software has been developed to our internal regime, and we have the verification records, but the standard's software clause asks for a documented assessment of the tools used in development. We have not documented that.",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 14
+  },
+  {
+    "instruction": "You are the certification engineer agreeing a compliance plan with a design engineer. You have just heard: \"The software has been developed to our internal regime, and we have...\" Answer in role as certification engineer.",
+    "input": "The software has been developed to our internal regime, and we have the verification records, but the standard's software clause asks for a documented assessment of the tools used in development. We have not documented that.",
+    "output": "Then that is another open item. I will need the tool assessment, and it must list the compilers and the test tools with their known issues and how you controlled them. That is a document, not a new development.",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 15
+  },
+  {
+    "instruction": "You are the design engineer. The other side has just said: \"Then that is another open item. I will need the tool assessment, and...\" Respond as design engineer.",
+    "input": "Then that is another open item. I will need the tool assessment, and it must list the compilers and the test tools with their known issues and how you controlled them. That is a document, not a new development.",
+    "output": "I agree. I will produce the tool assessment and the loss-of-cooling justification as one submission, so that they can be reviewed together. The motor-port test will follow once the laboratory confirms the date.",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 16
+  },
+  {
+    "instruction": "You are the certification engineer agreeing a compliance plan with a design engineer. The other party has just said: \"I agree. I will produce the tool assessment and the loss-of-cooling...\" Reply as certification engineer.",
+    "input": "I agree. I will produce the tool assessment and the loss-of-cooling justification as one submission, so that they can be reviewed together. The motor-port test will follow once the laboratory confirms the date.",
+    "output": "Then our plan is: enclosure clause closed, loss-of-cooling as a justified deviation, motor-port emission pending test, software assessment open. I will send the clause table with those statuses, and we will meet again after the test date is confirmed.",
+    "category": "persona_dialogue_turn",
+    "scenario": "standards compliance discussion",
+    "turn_index": 17
+  },
+  {
+    "instruction": "You are the customer's engineer calling a drive manufacturer about overvoltage trips. The exchange begins with you; open the customer technical complaint call in role as customer.",
+    "input": "",
+    "output": "I am calling about three of the drives you supplied to our line. They have been tripping on overvoltage during deceleration of a high-inertia fan. We have had the trips for two weeks, and we need to know whether it is the drive or our setting.",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 1
+  },
+  {
+    "instruction": "You are the support engineer. You have just heard: \"I am calling about three of the drives you supplied to our line. They...\" Take your turn as support engineer.",
+    "input": "I am calling about three of the drives you supplied to our line. They have been tripping on overvoltage during deceleration of a high-inertia fan. We have had the trips for two weeks, and we need to know whether it is the drive or our setting.",
+    "output": "I understand. Let me get the details before I suggest anything: the drive model and the fan inertia, and the trip code you see. On deceleration, overvoltage usually means that the braking energy is arriving faster than the drive can dissipate it.",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 2
+  },
+  {
+    "instruction": "You are the customer's engineer calling a drive manufacturer about overvoltage trips. You have just heard: \"I understand. Let me get the details before I suggest anything: the...\" Answer in role as customer.",
+    "input": "I understand. Let me get the details before I suggest anything: the drive model and the fan inertia, and the trip code you see. On deceleration, overvoltage usually means that the braking energy is arriving faster than the drive can dissipate it.",
+    "output": "It is the forty-kilowatt model, and the fan is a large centrifugal unit with a high inertia. The trip code is the one for DC-link overvoltage. We have not changed the deceleration time since commissioning.",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 3
+  },
+  {
+    "instruction": "You are the support engineer. The other side has just said: \"It is the forty-kilowatt model, and the fan is a large centrifugal...\" Respond as support engineer.",
+    "input": "It is the forty-kilowatt model, and the fan is a large centrifugal unit with a high inertia. The trip code is the one for DC-link overvoltage. We have not changed the deceleration time since commissioning.",
+    "output": "Then the first check is whether a brake resistor is fitted and whether the deceleration ramp is shorter than the coast-down of the fan. If the resistor is not fitted, the drive has only the capacitors to absorb the energy, and on a high-inertia fan that is often not enough.",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 4
+  },
+  {
+    "instruction": "You are the customer's engineer calling a drive manufacturer about overvoltage trips. The other party has just said: \"Then the first check is whether a brake resistor is fitted and whether...\" Reply as customer.",
+    "input": "Then the first check is whether a brake resistor is fitted and whether the deceleration ramp is shorter than the coast-down of the fan. If the resistor is not fitted, the drive has only the capacitors to absorb the energy, and on a high-inertia fan that is often not enough.",
+    "output": "I believe a resistor was specified, but I would have to check whether it was installed on all three units. What would explain two of the drives working and one tripping?",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 5
+  },
+  {
+    "instruction": "You are the support engineer. You have just heard: \"I believe a resistor was specified, but I would have to check whether...\" Take your turn as support engineer.",
+    "input": "I believe a resistor was specified, but I would have to check whether it was installed on all three units. What would explain two of the drives working and one tripping?",
+    "output": "If two work and one trips, compare the parameters first: the deceleration time and the overvoltage stall function. A difference in the ramp time would produce exactly that pattern. Then check the resistor wiring on the tripping unit.",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 6
+  },
+  {
+    "instruction": "You are the customer's engineer calling a drive manufacturer about overvoltage trips. You have just heard: \"If two work and one trips, compare the parameters first: the...\" Answer in role as customer.",
+    "input": "If two work and one trips, compare the parameters first: the deceleration time and the overvoltage stall function. A difference in the ramp time would produce exactly that pattern. Then check the resistor wiring on the tripping unit.",
+    "output": "We can read the parameters over the network today. If the parameters match, what next?",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 7
+  },
+  {
+    "instruction": "You are the support engineer. The other side has just said: \"We can read the parameters over the network today. If the parameters...\" Respond as support engineer.",
+    "input": "We can read the parameters over the network today. If the parameters match, what next?",
+    "output": "Then check the actual braking current during deceleration on the tripping unit against the two that work. If the resistor is disconnected or its thermostat has opened, the drive will trip at the same point each time.",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 8
+  },
+  {
+    "instruction": "You are the customer's engineer calling a drive manufacturer about overvoltage trips. The other party has just said: \"Then check the actual braking current during deceleration on the...\" Reply as customer.",
+    "input": "Then check the actual braking current during deceleration on the tripping unit against the two that work. If the resistor is disconnected or its thermostat has opened, the drive will trip at the same point each time.",
+    "output": "We can measure that. Suppose the resistor is connected and the parameters match; is there anything else on the drive side that would cause it only on that unit?",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 9
+  },
+  {
+    "instruction": "You are the support engineer. You have just heard: \"We can measure that. Suppose the resistor is connected and the...\" Take your turn as support engineer.",
+    "input": "We can measure that. Suppose the resistor is connected and the parameters match; is there anything else on the drive side that would cause it only on that unit?",
+    "output": "Another possibility is the DC-link capacitor bank: a unit with reduced capacitance reaches the overvoltage threshold sooner. That is less likely on a new drive, but it can be checked from the DC-link voltage rise during the stop.",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 10
+  },
+  {
+    "instruction": "You are the customer's engineer calling a drive manufacturer about overvoltage trips. You have just heard: \"Another possibility is the DC-link capacitor bank: a unit with reduced...\" Answer in role as customer.",
+    "input": "Another possibility is the DC-link capacitor bank: a unit with reduced capacitance reaches the overvoltage threshold sooner. That is less likely on a new drive, but it can be checked from the DC-link voltage rise during the stop.",
+    "output": "I will record the DC-link voltage during the next trip. In the meantime, should we lengthen the deceleration time on the tripping unit as a temporary measure?",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 11
+  },
+  {
+    "instruction": "You are the support engineer. The other side has just said: \"I will record the DC-link voltage during the next trip. In the...\" Respond as support engineer.",
+    "input": "I will record the DC-link voltage during the next trip. In the meantime, should we lengthen the deceleration time on the tripping unit as a temporary measure?",
+    "output": "As a temporary measure, lengthening the ramp is safe, and it lowers the braking power. I would note the change and the date, and I would not treat it as the fix; if the resistor is open, the trip will come back when the ramp is restored.",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 12
+  },
+  {
+    "instruction": "You are the customer's engineer calling a drive manufacturer about overvoltage trips. The other party has just said: \"As a temporary measure, lengthening the ramp is safe, and it lowers...\" Reply as customer.",
+    "input": "As a temporary measure, lengthening the ramp is safe, and it lowers the braking power. I would note the change and the date, and I would not treat it as the fix; if the resistor is open, the trip will come back when the ramp is restored.",
+    "output": "Agreed. I will read the parameters and the resistor status today, and send you the DC-link trace from the next trip. Can you look at it within a day of receiving it?",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 13
+  },
+  {
+    "instruction": "You are the support engineer. You have just heard: \"Agreed. I will read the parameters and the resistor status today, and...\" Take your turn as support engineer.",
+    "input": "Agreed. I will read the parameters and the resistor status today, and send you the DC-link trace from the next trip. Can you look at it within a day of receiving it?",
+    "output": "Yes. Send the parameter file from a working unit and from the tripping unit, and the trace. With those three items I can tell you whether it is the parameter set, the resistor, or the drive itself, and if it is the drive we will raise a case for a replacement under warranty.",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 14
+  },
+  {
+    "instruction": "You are the customer's engineer calling a drive manufacturer about overvoltage trips. You have just heard: \"Yes. Send the parameter file from a working unit and from the tripping...\" Answer in role as customer.",
+    "input": "Yes. Send the parameter file from a working unit and from the tripping unit, and the trace. With those three items I can tell you whether it is the parameter set, the resistor, or the drive itself, and if it is the drive we will raise a case for a replacement under warranty.",
+    "output": "Then you will have the files this afternoon. One more thing: if it turns out to be the resistor, is that covered under the drive warranty or is it a separate component?",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 15
+  },
+  {
+    "instruction": "You are the support engineer. The other side has just said: \"Then you will have the files this afternoon. One more thing: if it...\" Respond as support engineer.",
+    "input": "Then you will have the files this afternoon. One more thing: if it turns out to be the resistor, is that covered under the drive warranty or is it a separate component?",
+    "output": "The resistor is a separate component with its own warranty terms, and it is usually supplied with the drive as an option. I will check your order to see whether it was included on all three units and confirm the cover in writing today.",
+    "category": "persona_dialogue_turn",
+    "scenario": "customer technical complaint call",
+    "turn_index": 16
+  }
+]

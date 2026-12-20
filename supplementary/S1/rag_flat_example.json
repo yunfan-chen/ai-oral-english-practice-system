@@ -1,0 +1,8 @@
+{
+  "framework": "flat single-embedding",
+  "items": [
+    {"id": "q001", "retrieved": ["P18", "P19", "P20"], "answer_correct": false},
+    {"id": "q002", "retrieved": ["H7-S4", "P21", "P22"], "answer_correct": true},
+    {"id": "q003", "retrieved": ["P11", "P12", "P13"], "answer_correct": false}
+  ]
+}

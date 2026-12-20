@@ -1,0 +1,20 @@
+{
+  "configs": [
+    {
+      "name": "VITS2",
+      "utmos": [3.55, 3.62, 3.69],
+      "records": [
+        {"ref": "The shaft turns at rated torque.", "hyp": "The shaft turns at rated torque.", "delay_ms": 450},
+        {"ref": "Moment bends the beam.", "hyp": "Moment bends the beam.", "delay_ms": 450}
+      ]
+    },
+    {
+      "name": "fine-tuned GPT-SoVits v2",
+      "utmos": [4.12, 4.18, 4.24],
+      "records": [
+        {"ref": "The shaft turns at rated torque.", "hyp": "The shaft turns at rated torque.", "delay_ms": 320},
+        {"ref": "Moment bends the beam.", "hyp": "Moment bends the beam.", "delay_ms": 320}
+      ]
+    }
+  ]
+}

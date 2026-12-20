@@ -1,0 +1,8 @@
+{"items": [
+  {"term": "torque", "type": "word", "correct": true},
+  {"term": "moment", "type": "word", "correct": true},
+  {"term": "bending moment", "type": "compound", "correct": true},
+  {"term": "self-attention", "type": "compound", "correct": true},
+  {"term": "1200 rpm", "type": "number_unit", "correct": true},
+  {"term": "3.6 N·m", "type": "number_unit", "correct": false}
+]}

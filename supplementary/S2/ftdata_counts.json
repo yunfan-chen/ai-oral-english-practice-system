@@ -1,0 +1,10 @@
+{
+  "note": "Counts are item counts. The 199 persona dialogue turns are consecutive turns inside the persona scenarios and are not independent samples. The material was used only for fine-tuning; there is no held-out split and no evaluation in the paper uses these items.",
+  "counts": {
+    "teacher_self_cognition": 79,
+    "teacher_style": 81,
+    "persona_self_cognition": 80,
+    "persona_dialogue_turn": 199
+  },
+  "total": 439
+}

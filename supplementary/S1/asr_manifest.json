@@ -1,0 +1,21 @@
+{
+  "baseline": "Whisper-large-v3",
+  "configs": [
+    {
+      "name": "Whisper-large-v3",
+      "records": [
+        {"ref": "The motor delivers rated torque at the shaft.", "hyp": "The motor delivers rated torque at the shaft.", "delay_ms": 485},
+        {"ref": "A moment bends the beam about the chosen axis.", "hyp": "A moment bends the beam about the chosen axis.", "delay_ms": 470},
+        {"ref": "Read the rated torque on the datasheet.", "hyp": "Read the rated talk on the data sheet.", "delay_ms": 480}
+      ]
+    },
+    {
+      "name": "fine-tuned",
+      "records": [
+        {"ref": "The motor delivers rated torque at the shaft.", "hyp": "The motor delivers rated torque at the shaft.", "delay_ms": 260},
+        {"ref": "A moment bends the beam about the chosen axis.", "hyp": "A moment bends the beam about the chosen axis.", "delay_ms": 255},
+        {"ref": "Read the rated torque on the datasheet.", "hyp": "Read the rated torque on the datasheet.", "delay_ms": 265}
+      ]
+    }
+  ]
+}

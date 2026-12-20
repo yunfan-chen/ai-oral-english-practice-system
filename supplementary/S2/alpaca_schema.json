@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "S2 LLM fine-tuning item (Alpaca format)",
+  "type": "object",
+  "required": ["instruction", "output", "category", "scenario"],
+  "properties": {
+    "instruction": {
+      "type": "string",
+      "description": "Task or question the model should answer."
+    },
+    "input": {
+      "type": "string",
+      "description": "Optional context or prior turn; empty string when none."
+    },
+    "output": {
+      "type": "string",
+      "description": "Target response the model should produce."
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "teacher_self_cognition",
+        "teacher_style",
+        "persona_self_cognition",
+        "persona_dialogue_turn"
+      ],
+      "description": "Which fine-tuning set the item belongs to."
+    },
+    "scenario": {
+      "type": "string",
+      "description": "Short label of the scenario the item teaches."
+    },
+    "turn_index": {
+      "type": "integer",
+      "description": "For persona dialogue turns, the consecutive turn index inside the scenario; omitted for independent items."
+    }
+  }
+}

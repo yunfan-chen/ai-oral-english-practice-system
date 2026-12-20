@@ -1,0 +1,45 @@
+[
+  {
+    "id": "q001",
+    "question": "What is the difference between torque and moment?",
+    "source": {"document_id": "H3-S2", "document_restricted": false},
+    "gold_passages": ["H3-S2", "P12"],
+    "reference": {
+      "answer": "Both are force times a distance. A moment is taken about a chosen point or axis and can bend a beam or tip a body; torque is the same product taken about the rotation axis of a shaft and turns the shaft.",
+      "key_points": [
+        "both are force times distance",
+        "moment is about a chosen point or axis and bends or tips",
+        "torque is about the shaft rotation axis and spins the shaft"
+      ]
+    },
+    "taxonomy": "definition"
+  },
+  {
+    "id": "q002",
+    "question": "Is the attention layer permutation-invariant?",
+    "source": {"document_id": "H7-S4", "document_restricted": true},
+    "gold_passages": ["H7-S4"],
+    "reference": {
+      "answer": "The self-attention operation itself treats input tokens as an unordered set; positional information must be supplied separately through positional encoding.",
+      "key_points": [
+        "self-attention treats tokens as an unordered set",
+        "positional order is supplied by positional encoding"
+      ]
+    },
+    "taxonomy": "concept"
+  },
+  {
+    "id": "q003",
+    "question": "Where on a motor datasheet do I read the torque the shaft delivers?",
+    "source": {"document_id": "H3-S2", "document_restricted": false},
+    "gold_passages": ["P12"],
+    "reference": {
+      "answer": "The rated torque listed on the motor datasheet is the torque the shaft delivers at the rated operating point.",
+      "key_points": [
+        "rated torque on the datasheet",
+        "what the shaft delivers at the rated point"
+      ]
+    },
+    "taxonomy": "procedural"
+  }
+]

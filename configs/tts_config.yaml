@@ -1,0 +1,27 @@
+# TTS configuration — synthesis and evaluation settings.
+synthesizer:
+  proposed: "GPT-SoVits v2 (fine-tuned)"
+  comparisons:
+    - "VITS2"
+    - "Bark (multilingual)"
+    - "GPT-SoVits v2 (unadapted)"
+
+finetuning:
+  base_model: "GPT-SoVits v2"
+  clips: 100                             # LJSpeech indices 1-11000, disjoint from held-out ASR set
+  disjoint_from: "asr_heldout_2100"
+
+evaluation:
+  naturalness_metric: "UTMOS"           # predicted score, not a human MOS
+  round_trip:
+    recognizer: "whisper-large-v3"
+    metric: "wer"
+  delay_metric: "text_to_first_audio_packet"
+  bootstrap_resamples: 2000
+  confidence_interval: 0.95
+
+term_probe:
+  word_count: 40
+  compound_term_count: 40
+  number_unit_count: 40
+  round_trip_set: 120                   # 117/120 reported in the manuscript

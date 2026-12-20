@@ -1,0 +1,20 @@
+# Light dependencies for the evaluation scripts in scripts/
+numpy>=1.24
+pyyaml>=6.0
+
+# --- Heavy dependencies (only needed to run inference components) ---
+# Install the subset matching the component you run; versions are the ones reported
+# in model_manifest.md.
+# torch>=2.0
+# transformers>=4.40
+# faster-whisper>=1.0
+# openai-whisper>=20231117
+# FlagEmbedding>=1.3
+# sentence-transformers>=3.0
+# ctranslate2>=4.0          # CTranslate2 runtime (used by faster-whisper)
+# fastapi>=0.110
+# uvicorn>=0.27
+# langchain>=0.2
+# LLaMA-Factory>=0.9        # LoRA training for the role-conditioned LLM
+# librosa>=0.10
+# soundfile>=0.12

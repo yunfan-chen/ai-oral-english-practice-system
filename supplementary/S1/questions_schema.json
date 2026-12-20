@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "S1 retrieval benchmark item",
+  "type": "object",
+  "required": ["id", "question", "source", "gold_passages", "reference", "taxonomy"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable item identifier, q001..q300."
+    },
+    "question": {
+      "type": "string",
+      "description": "The student's English question, in the wording used at query time."
+    },
+    "source": {
+      "type": "object",
+      "description": "Provenance of the question.",
+      "properties": {
+        "document_id": {
+          "type": "string",
+          "description": "Handout or paper identifier. Full handout text is not redistributable; the identifier is retained instead."
+        },
+        "document_restricted": {
+          "type": "boolean",
+          "description": "True when the source handout full text cannot be shared."
+        }
+      }
+    },
+    "gold_passages": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Passage identifiers counted as relevant for this question. A retrieved passage is relevant only if it appears here."
+    },
+    "reference": {
+      "type": "object",
+      "description": "Reference answer and the key points a satisfying answer must cover.",
+      "properties": {
+        "answer": {"type": "string"},
+        "key_points": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "Each required point; an answer covering every point satisfies the binary judgment."
+        }
+      }
+    },
+    "taxonomy": {
+      "type": "string",
+      "description": "Item category, see taxonomy.csv."
+    },
+    "annotation": {
+      "type": "object",
+      "description": "Optional author annotation on the 100-item answer-level subset.",
+      "properties": {
+        "faithful": {"type": "boolean", "description": "The cited passage actually supports the claim."},
+        "unsupported": {"type": "boolean", "description": "At least one claim is not supported by any retrieved passage."},
+        "attributed": {"type": "boolean", "description": "The cited passage falls inside the gold evidence set."}
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# Non-native probe recording settings (§4.2).
+probe:
+  speakers:
+    - "one lecturer in electrical engineering"
+    - "one lecturer in computer science"
+  sentences_per_speaker: 60               # 60 sentences per speaker; 120 recordings per condition
+  conditions:
+    - "read aloud"
+    - "oral production"
+  recordings_per_condition: 120           # 240 recordings total across speakers and conditions
+
+collection:
+  record_audio: true
+  record_transcript: true
+  record_session_log: true
+  enrolled_learner_data_collected: false  # no data from enrolled course students was collected; probe speakers are the authors themselves, not course learners

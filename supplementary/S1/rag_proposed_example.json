@@ -1,0 +1,11 @@
+{
+  "framework": "proposed",
+  "items": [
+    {"id": "q001", "retrieved": ["H3-S2", "P12", "P19"], "answer_correct": true,
+     "cited_passages": ["H3-S2"], "faithful": true, "unsupported": false, "attributed": true},
+    {"id": "q002", "retrieved": ["H7-S4", "P21", "P22"], "answer_correct": true,
+     "cited_passages": ["H7-S4"], "faithful": true, "unsupported": false, "attributed": true},
+    {"id": "q003", "retrieved": ["P12", "P11", "P13"], "answer_correct": true,
+     "cited_passages": ["P12"], "faithful": true, "unsupported": false, "attributed": true}
+  ]
+}
